@@ -1,261 +1,54 @@
 {
- "updated_at": "2026-12-04T08:48+09:00",
+ "updated_at": "2026-12-04T21:58+09:00",
  "today": "2026-12-04",
  "sources": {
   "wanted": {
    "label": "원티드",
-   "count": 293,
-   "ok": false,
-   "error": "0건",
-   "last_ok": "2026-11-29T14:40+09:00"
+   "count": 324,
+   "ok": true,
+   "error": null,
+   "note": null,
+   "last_ok": "2026-12-04T21:58+09:00"
   },
   "saramin": {
    "label": "사람인",
-   "count": 105,
+   "count": 123,
    "ok": true,
    "error": null,
    "note": null,
-   "last_ok": "2026-12-04T08:48+09:00"
+   "last_ok": "2026-12-04T21:58+09:00"
   },
   "jobkorea": {
    "label": "잡코리아",
-   "count": 62,
+   "count": 74,
    "ok": true,
    "error": null,
    "note": null,
-   "last_ok": "2026-12-04T08:48+09:00"
+   "last_ok": "2026-12-04T21:58+09:00"
   },
   "jasoseol": {
    "label": "자소설닷컴",
-   "count": 52,
+   "count": 56,
    "ok": true,
    "error": null,
    "note": null,
-   "last_ok": "2026-12-04T08:48+09:00"
+   "last_ok": "2026-12-04T21:58+09:00"
   }
  },
  "stats": {
-  "total": 488,
-  "new_today": 60,
-  "bigco": 95,
-  "public": 57,
+  "total": 546,
+  "new_today": 160,
+  "bigco": 93,
+  "public": 60,
   "cats": {
-   "ios": 40,
-   "product": 81,
-   "ai": 301,
-   "mobile": 31,
-   "dev": 50
+   "ios": 41,
+   "product": 82,
+   "ai": 356,
+   "mobile": 30,
+   "dev": 53
   }
  },
  "jobs": [
-  {
-   "id": "saramin:55733046",
-   "source": "saramin",
-   "title": "외국계 식품회사 Indirect Procurement 채용",
-   "company": "타이슨푸드코리아(유)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733046",
-   "cats": [
-    "dev"
-   ],
-   "level": "any",
-   "region": "세종 세종특별자치시 외",
-   "region_key": "세종",
-   "deadline": "2026-12-20",
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": true,
-   "bigco": false,
-   "sector": "비품관리, 자산관리, Excel, 데이터분석, 구매관리",
-   "employment_type": "정규직",
-   "salary": "면접 후 협의",
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55739630",
-   "source": "saramin",
-   "title": "상품 가격 전략(B마트)",
-   "company": "(주)우아한형제들",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739630",
-   "cats": [
-    "dev"
-   ],
-   "level": "any",
-   "region": "서울 송파구",
-   "region_key": "서울",
-   "deadline": "2026-12-15",
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": true,
-   "bigco": true,
-   "sector": "AI(인공지능), Excel, 전략기획",
-   "employment_type": "계약직",
-   "salary": "면접 후 협의",
-   "group": "우아한형제들그룹",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55739651",
-   "source": "saramin",
-   "title": "운영지원(B마트)",
-   "company": "(주)우아한형제들",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739651",
-   "cats": [
-    "dev"
-   ],
-   "level": "any",
-   "region": "서울 송파구",
-   "region_key": "서울",
-   "deadline": "2026-12-15",
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": true,
-   "bigco": true,
-   "sector": "AI(인공지능), SQL, Excel, 프로모션기획, 카탈로그",
-   "employment_type": "계약직",
-   "salary": "면접 후 협의",
-   "group": "우아한형제들그룹",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55742373",
-   "source": "saramin",
-   "title": "[본사] AI 체험형 청년인턴 채용(사무)",
-   "company": "한국보훈복지의료공단",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742373",
-   "cats": [
-    "dev"
-   ],
-   "level": "intern",
-   "region": "강원 원주시",
-   "region_key": "강원",
-   "deadline": "2026-12-14",
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": true,
-   "bigco": true,
-   "sector": "사무직, 서무, 문서작성, 사무보조, 사무행정",
-   "employment_type": "인턴",
-   "salary": "면접 후 협의",
-   "group": "국가보훈부그룹",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55742460",
-   "source": "saramin",
-   "title": "Product Marketing 그룹, 가공그룹 채용",
-   "company": "(주)티씨케이",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742460",
-   "cats": [
-    "dev"
-   ],
-   "level": "any",
-   "region": "경기 성남시 분당구 외",
-   "region_key": "경기",
-   "deadline": "2026-12-11",
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": true,
-   "bigco": false,
-   "sector": "정보보안, SE(시스템엔지니어), 전표입력, 지게차, 영업관리",
-   "employment_type": "정규직",
-   "salary": "면접 후 협의",
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55742500",
-   "source": "saramin",
-   "title": "[본사] AI 체험형 청년인턴 채용(홍보)",
-   "company": "한국보훈복지의료공단",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742500",
-   "cats": [
-    "dev"
-   ],
-   "level": "intern",
-   "region": "강원 원주시",
-   "region_key": "강원",
-   "deadline": "2026-12-14",
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": true,
-   "bigco": true,
-   "sector": "AI(인공지능), AIX, 영상자막, 영상제작, 영상편집",
-   "employment_type": "인턴",
-   "salary": "면접 후 협의",
-   "group": "국가보훈부그룹",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55742725",
-   "source": "saramin",
-   "title": "[신세계아이앤씨] 보안관제 직무 인재모집(채용 시 마감)",
-   "company": "(주)신세계아이앤씨",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742725",
-   "cats": [
-    "dev"
-   ],
-   "level": "any",
-   "region": "경기 김포시 외",
-   "region_key": "경기",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": true,
-   "bigco": true,
-   "sector": "정보보안, 데이터분석, 보안관제",
-   "employment_type": "정규직",
-   "salary": "면접 후 협의",
-   "group": "신세계그룹",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55743506",
-   "source": "saramin",
-   "title": "[경인지역관내] 공무직(시설방호원) 채용",
-   "company": "근로복지공단",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743506",
-   "cats": [
-    "dev"
-   ],
-   "level": "junior",
-   "region": "경기 부천시 원미구",
-   "region_key": "경기",
-   "deadline": "2026-12-09",
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": true,
-   "bigco": true,
-   "sector": "문서작성, 사무행정, 서류관리, 경비원, 보안요원",
-   "employment_type": "정규직",
-   "salary": "면접 후 협의",
-   "group": "고용노동부그룹",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
   {
    "id": "saramin:55744202",
    "source": "saramin",
@@ -335,6 +128,2895 @@
    "logo": null
   },
   {
+   "id": "saramin:55751234",
+   "source": "saramin",
+   "title": "[Telta] AI 솔루션 기획·운영 매니저(Solution Engineer) 채용",
+   "company": "주식회사텔타(TeltaInc.)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751234",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "솔루션, AI(인공지능), 개발PM, 소프트웨어개발",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55751244",
+   "source": "saramin",
+   "title": "[Telta] AI 프로덕트 엔지니어(AI Product Engineer) 채용",
+   "company": "주식회사텔타(TeltaInc.)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751244",
+   "cats": [
+    "product",
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "백엔드/서버개발, AI(인공지능), 프론트엔드, 풀스택, 소프트웨어개발",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55751565",
+   "source": "saramin",
+   "title": "[보령 CHQ] Corporate Structure Team 채용연계형 인턴",
+   "company": "(주)보령",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751565",
+   "cats": [
+    "dev"
+   ],
+   "level": "intern",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": "2026-12-15",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": false,
+   "sector": "인프라, AI(인공지능), Excel, PowerPoint, 리서치",
+   "employment_type": "인턴",
+   "salary": "면접 후 협의",
+   "group": "보령홀딩스그룹",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55751987",
+   "source": "saramin",
+   "title": "[보령 글로벌본부] Global Strategy Manager 채용연계형 인턴",
+   "company": "(주)보령",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751987",
+   "cats": [
+    "dev"
+   ],
+   "level": "intern",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": "2026-12-15",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": false,
+   "sector": "문서작성, Excel, PowerPoint, 전략기획, 데이터분석",
+   "employment_type": "인턴",
+   "salary": "면접 후 협의",
+   "group": "보령홀딩스그룹",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55753103",
+   "source": "saramin",
+   "title": "(주)애니파이브 - AI 엔지니어 정규직 채용(신입/경력)",
+   "company": "㈜애니파이브",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753103",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 구로구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), Python, 빅데이터, 챗봇, IoT",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/e9277ae0f65f.png"
+  },
+  {
+   "id": "saramin:55753105",
+   "source": "saramin",
+   "title": "[타이로스코프] 풀스택 개발(React Native / Spring Boot)",
+   "company": "(주)타이로스코프",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753105",
+   "cats": [
+    "mobile"
+   ],
+   "level": "senior",
+   "region": "울산 중구",
+   "region_key": "울산",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "React-Native, SpringBoot, 풀스택, 의약·제약",
+   "employment_type": "정규직·계약직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/a2714c68165e.png"
+  },
+  {
+   "id": "saramin:55753179",
+   "source": "saramin",
+   "title": "풀스택 개발(React Native / Spring Boot)",
+   "company": "(주)타이로스코프",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753179",
+   "cats": [
+    "mobile"
+   ],
+   "level": "senior",
+   "region": "울산 중구",
+   "region_key": "울산",
+   "deadline": "2027-01-02",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "S/W, 풀스택, 의약·제약",
+   "employment_type": "계약직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "wanted",
+     "url": "https://www.wanted.co.kr/wd/401888"
+    }
+   ],
+   "logo": "logos/a2714c68165e.png"
+  },
+  {
+   "id": "saramin:55753306",
+   "source": "saramin",
+   "title": "[서울강남] Product Engineer/BackEnd파트 (경력 5년이상)",
+   "company": "에이치알포유(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753306",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "백엔드/서버개발, 개발PM, 스크립트, 인터페이스, AWS",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55753356",
+   "source": "saramin",
+   "title": "(주)프리케어솔루션 AI개발자 채용 공고",
+   "company": "(주)프리케어솔루션",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753356",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 금천구",
+   "region_key": "서울",
+   "deadline": "2026-12-25",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "백엔드/서버개발, SI·시스템통합, 솔루션업체, 소프트웨어개발",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55753371",
+   "source": "saramin",
+   "title": "AI 에이전트 주니어 개발자(1~4년차)",
+   "company": "(주)라이너스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753371",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), AI(인공지능), SI·시스템통합, 시스템관리, 솔루션업체",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55753464",
+   "source": "saramin",
+   "title": "인공위성기업 [루미르] AI 엔지니어 채용",
+   "company": "루미르(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753464",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 용인시 수지구",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": "상시채용",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), AI(인공지능), 항공, 우주",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50485210"
+    }
+   ],
+   "logo": null
+  },
+  {
+   "id": "saramin:55753575",
+   "source": "saramin",
+   "title": "[단기계약직] AI번역 중국어, 베트남어 담당자 (충원 시 마감)",
+   "company": "NC",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753575",
+   "cats": [
+    "dev"
+   ],
+   "level": "any",
+   "region": "경기 성남시 분당구",
+   "region_key": "경기",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": false,
+   "sector": "게임개발, AI(인공지능), 통/번역, 게임기획",
+   "employment_type": "계약직",
+   "salary": "면접 후 협의",
+   "group": "엔씨그룹",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55753673",
+   "source": "saramin",
+   "title": "[HR SaaS 전문기업] 풀재택-AI Platform Engineer (경력 3년~)",
+   "company": "주식회사 스카우트앤컴퍼니",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753673",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": "2026-12-19",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), 솔루션업체, 소프트웨어개발",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55753759",
+   "source": "saramin",
+   "title": "2026년도 하반기 직원 채용(기술직_전산)",
+   "company": "한전원자력연료(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753759",
+   "cats": [
+    "dev"
+   ],
+   "level": "intern",
+   "region": "대전 유성구 외",
+   "region_key": "대전",
+   "deadline": "2026-12-17",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": true,
+   "sector": "기술지원, 보안컨설팅, 정보보안, 사업관리, 보안관제",
+   "employment_type": "인턴",
+   "salary": "면접 후 협의",
+   "group": "한국전력공사그룹",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/819bd0f790cf.png"
+  },
+  {
+   "id": "saramin:55753802",
+   "source": "saramin",
+   "title": "R&D Engineer / Product Engineer / Sustaining Engineer",
+   "company": "(주)레존텍",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753802",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "경기 안양시 동안구",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "기술엔지니어, 기타제조업",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55753838",
+   "source": "saramin",
+   "title": "[티와이엘] AI 서비스 개발 및 운영 개발자 모집",
+   "company": "(주)티와이엘",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753838",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "대전 유성구",
+   "region_key": "대전",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), AI(인공지능), SI·시스템통합, 소프트웨어개발, SM",
+   "employment_type": "계약직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484580"
+    }
+   ],
+   "logo": null
+  },
+  {
+   "id": "saramin:55753990",
+   "source": "saramin",
+   "title": "[일본 도쿄,사이타마,가나가와 근무]  AI·데이터 엔지니어 J135",
+   "company": "(주)마이나비코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753990",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "일본",
+   "region_key": "해외/원격",
+   "deadline": "2026-12-19",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), 딥러닝, 데이터분석가, 데이터엔지니어, 프론트엔드",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55754344",
+   "source": "saramin",
+   "title": "AI Agent Engineer (M365 & Automation) 모집",
+   "company": "(주)나인닷츠컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754344",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "유지보수, SE(시스템엔지니어), 기술지원, 정보보안, 솔루션",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/e873bf73adbd.png"
+  },
+  {
+   "id": "saramin:55754591",
+   "source": "saramin",
+   "title": "쎄트렉아이 2026 신입 채용, SI Future-Ship 모집",
+   "company": "(주)쎄트렉아이",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754591",
+   "cats": [
+    "dev"
+   ],
+   "level": "junior",
+   "region": "대전 유성구 외",
+   "region_key": "대전",
+   "deadline": "2026-12-20",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": false,
+   "sector": "백엔드/서버개발, 웹개발, 유지보수, 정보보안, 프론트엔드",
+   "employment_type": "정규직",
+   "salary": "면접 후 협의",
+   "group": "쎄트렉아이그룹",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/4ee155cf2ba0.png"
+  },
+  {
+   "id": "saramin:55754735",
+   "source": "saramin",
+   "title": "[다비치안경체인] AX 엔지니어 · LLM 엔지니어 경력직 채용",
+   "company": "(주)다비치안경체인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754735",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), Python, 머신러닝, 데이터분석가, 데이터엔지니어",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55754929",
+   "source": "saramin",
+   "title": "산업 맞춤형 AI 모델 및 서비스 개발 연구원 모집",
+   "company": "(주)뎁스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754929",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경남 창원시 의창구",
+   "region_key": "경남",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), R&D, AI(인공지능), Python, 연구원",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55755009",
+   "source": "saramin",
+   "title": "2026년도 하반기 직원 채용(연구직_전산)",
+   "company": "한전원자력연료(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755009",
+   "cats": [
+    "dev"
+   ],
+   "level": "intern",
+   "region": "대전 유성구",
+   "region_key": "대전",
+   "deadline": "2026-12-17",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": true,
+   "sector": "알고리즘, S/W, C++, C언어, 연구원",
+   "employment_type": "인턴",
+   "salary": "면접 후 협의",
+   "group": "한국전력공사그룹",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/819bd0f790cf.png"
+  },
+  {
+   "id": "saramin:55755225",
+   "source": "saramin",
+   "title": "2026년도 하반기 직원 채용(연구직_열수력)",
+   "company": "한전원자력연료(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755225",
+   "cats": [
+    "dev"
+   ],
+   "level": "intern",
+   "region": "대전 유성구",
+   "region_key": "대전",
+   "deadline": "2026-12-17",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": true,
+   "sector": "AI(인공지능), C++, Python, 인/허가, 연구원",
+   "employment_type": "인턴",
+   "salary": "면접 후 협의",
+   "group": "한국전력공사그룹",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/819bd0f790cf.png"
+  },
+  {
+   "id": "saramin:55756007",
+   "source": "saramin",
+   "title": "각 부문별 신입/경력 모집",
+   "company": "(주)판타지오",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756007",
+   "cats": [
+    "dev"
+   ],
+   "level": "any",
+   "region": "서울 강남구 외",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": false,
+   "sector": "AI(인공지능), 더존, 계산서발행, 관리회계, 급여(Payroll)",
+   "employment_type": "정규직",
+   "salary": "면접 후 협의",
+   "group": "미래아이앤지그룹",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55756084",
+   "source": "saramin",
+   "title": "[모아씨앤씨] AI사업부 팀원 AI Agent Engineer 채용",
+   "company": "모아씨앤씨(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756084",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), 광고대행사",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55756086",
+   "source": "saramin",
+   "title": "AI CCTV Solution 전문엔지니어 모집",
+   "company": "나무아이씨티(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756086",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "경기 수원시 영통구",
+   "region_key": "경기",
+   "deadline": "2027-02-02",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "물리보안, 시스템관리, 솔루션업체, 소프트웨어개발, SM",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55756141",
+   "source": "saramin",
+   "title": "[서울]오가노플러스 AI · Bioinformatics 연구개발 인력 채용",
+   "company": "(주)오가노플러스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756141",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2027-01-08",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "R&D, 딥러닝, 머신러닝, 기술연구, R&D기획",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55756383",
+   "source": "saramin",
+   "title": "[신입/아르바이트] 웹 서비스 및 AI 솔루션 풀스택 개발자 채용",
+   "company": "큰강디자인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756383",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "대전 유성구",
+   "region_key": "대전",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "기술지원, 웹개발, 소프트웨어개발",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55756634",
+   "source": "saramin",
+   "title": "[베스핀글로벌] AI 개발자(경력)",
+   "company": "베스핀글로벌(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756634",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "백엔드/서버개발, AI(인공지능), 데이터엔지니어, PL(프로젝트리더), IT컨설팅",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55756851",
+   "source": "saramin",
+   "title": "[정규직] AI-BOAT RAG 엔지니어(경력) 채용",
+   "company": "(주)퀸텟시스템즈",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756851",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": "2026-12-11",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "솔루션, 백엔드/서버개발, AI(인공지능), Python, API",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55757070",
+   "source": "saramin",
+   "title": "AI 통역 서비스 - 시스템 엔지니어",
+   "company": "스콘에이아이(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757070",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시채용",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "SE(시스템엔지니어), 소프트웨어개발",
+   "employment_type": "계약직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487135"
+    }
+   ],
+   "logo": "logos/b88d7633ea39.png"
+  },
+  {
+   "id": "saramin:55757167",
+   "source": "saramin",
+   "title": "AX Builder (AI Engineer)",
+   "company": "(주)엘에스에스씨",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757167",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 금천구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "데이터엔지니어, 기술지원, 솔루션, 백엔드/서버개발, 데이터분석가",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "wanted",
+     "url": "https://www.wanted.co.kr/wd/401956"
+    },
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487501"
+    }
+   ],
+   "logo": null
+  },
+  {
+   "id": "saramin:55757201",
+   "source": "saramin",
+   "title": "[서초] AI 인프라·GPU 플랫폼 기업 Physical AI Engineer (UAV)",
+   "company": "피플뱅크코리아(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757201",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), AI(인공지능), 아웃소싱",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55757246",
+   "source": "saramin",
+   "title": "AI 통역 서비스 - 온사이트 프론트엔드 개발자",
+   "company": "스콘에이아이(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757246",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "프론트엔드, 소프트웨어개발",
+   "employment_type": "계약직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/b88d7633ea39.png"
+  },
+  {
+   "id": "saramin:55757795",
+   "source": "saramin",
+   "title": "Product Engineer(인턴) 모집",
+   "company": "(주)플랜핏",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757795",
+   "cats": [
+    "product"
+   ],
+   "level": "intern",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "프로덕트엔지니어, 소프트웨어개발",
+   "employment_type": "인턴직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/b746ce25b01d.png"
+  },
+  {
+   "id": "saramin:55757807",
+   "source": "saramin",
+   "title": "AI 엔지니어-음성AI(TTS, ASR)",
+   "company": "넷마블(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757807",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 구로구",
+   "region_key": "서울",
+   "deadline": "2027-01-02",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": "AI(인공지능), 기술지원, AI(인공지능), 딥러닝, 머신러닝",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55757822",
+   "source": "saramin",
+   "title": "AI 엔지니어-게임 에이전트(VLM)",
+   "company": "넷마블(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757822",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 구로구",
+   "region_key": "서울",
+   "deadline": "2027-01-02",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": "AI(인공지능), 기술지원, 솔루션, AI(인공지능), 딥러닝",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55757981",
+   "source": "saramin",
+   "title": "[코스피 상장사] 기술연구소 AI 연구원 경력사원 모집",
+   "company": "산일전기(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757981",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 안산시 단원구",
+   "region_key": "경기",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), AI(인공지능), LLM, RAG, Finetuning",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487810"
+    }
+   ],
+   "logo": null
+  },
+  {
+   "id": "saramin:55758316",
+   "source": "saramin",
+   "title": "[코지하우스] 프랜차이즈 본사 AI 프로그램 개발 경력직(계약직)",
+   "company": "(주)코지하우스코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758316",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "부산 해운대구",
+   "region_key": "부산",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "백엔드/서버개발, AI(인공지능), Linux, Python, 딥러닝",
+   "employment_type": "계약직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55758602",
+   "source": "saramin",
+   "title": "AI 개발 인력 채용(경력)",
+   "company": "(주)오픈링크시스템",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758602",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 송파구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), 시스템관리, 소프트웨어개발",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55758779",
+   "source": "saramin",
+   "title": "로보틱스 스타트업 - 웨어러블 로봇 모바일 앱 개발자 (Jr.)",
+   "company": "엔터웨이파트너스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758779",
+   "cats": [
+    "ios"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-19",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "iOS, Android, 앱개발, Flutter, 메카트로닉스",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55758861",
+   "source": "saramin",
+   "title": "석박사 AI Research Engineer (Vision & NLP)",
+   "company": "코드비전(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758861",
+   "cats": [
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), AI(인공지능), 소프트웨어개발",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55758902",
+   "source": "saramin",
+   "title": "[KH정보교육원AX 부산] KDT 훈련강사 구인(웹개발, AI개발)",
+   "company": "(주)케이에이치정보교육원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758902",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "부산 부산진구",
+   "region_key": "부산",
+   "deadline": "2027-01-08",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "IT강사, 직업훈련, 컴퓨터교육, IT학원",
+   "employment_type": "계약직·위촉직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55759098",
+   "source": "saramin",
+   "title": "(주)케이엑스넥스지 AI 응용 소프트웨어 개발자",
+   "company": "(주)케이엑스넥스지",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759098",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강동구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), 네트워크보안, 정보보안",
+   "employment_type": "정규직·계약직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55759244",
+   "source": "saramin",
+   "title": "의약품 유통 플랫폼·AI 서비스 개발자 채용",
+   "company": "(주)에스디파마",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759244",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "경기 남양주시",
+   "region_key": "경기",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "백엔드/서버개발, 앱개발, 웹개발, 유지보수, 퍼블리셔",
+   "employment_type": "정규직·계약직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "saramin:55759628",
+   "source": "saramin",
+   "title": "[로봇 스타트업] 산업용 비전 AI 엔지니어 경력 채용",
+   "company": "(주)에이딘로보틱스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759628",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 안양시 동안구",
+   "region_key": "경기",
+   "deadline": "2027-01-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "AI(인공지능), 로봇엔지니어, 로봇설계, 알고리즘, 로봇제어",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/fae13b4e75b3.png"
+  },
+  {
+   "id": "saramin:55759707",
+   "source": "saramin",
+   "title": "AI 서비스 서버 인프라 및 DB 운영 엔지니어",
+   "company": "예진(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759707",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 송파구",
+   "region_key": "서울",
+   "deadline": "2026-12-07",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "인프라, AWS, Docker, MySQL, PostgreSQL",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50489433"
+    }
+   ],
+   "logo": null
+  },
+  {
+   "id": "saramin:55759727",
+   "source": "saramin",
+   "title": "[라온피플] AI 플랫폼 개발자(ML 도메인) 채용",
+   "company": "라온피플(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759727",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 과천시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "SI개발, 딥러닝, 머신러닝, 영상처리, 임베디드",
+   "employment_type": "정규직",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "wanted:393988",
+   "source": "wanted",
+   "title": "[제품 본부] AI Engineer(Platform)-전문연구요원 가능",
+   "company": "매드업",
+   "url": "https://www.wanted.co.kr/wd/393988",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/d4d729562313.png"
+  },
+  {
+   "id": "wanted:394698",
+   "source": "wanted",
+   "title": "[AI 마케팅 개발실] Forward Deployed Engineer (FDE)",
+   "company": "매드업",
+   "url": "https://www.wanted.co.kr/wd/394698",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": "2027-01-03",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/d4d729562313.png"
+  },
+  {
+   "id": "wanted:395717",
+   "source": "wanted",
+   "title": "[FDE] Forward Deployed Engineer - 그로스 셀",
+   "company": "포트로직스",
+   "url": "https://www.wanted.co.kr/wd/395717",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/c36b62b2274c.png"
+  },
+  {
+   "id": "wanted:395871",
+   "source": "wanted",
+   "title": "[FDE] Forward Deployed Engineer - 오퍼레이션 셀",
+   "company": "포트로직스",
+   "url": "https://www.wanted.co.kr/wd/395871",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": "2026-12-30",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/c36b62b2274c.png"
+  },
+  {
+   "id": "wanted:397776",
+   "source": "wanted",
+   "title": "[운영솔루션실]Product Engineer",
+   "company": "한국신용데이터(KCD)",
+   "url": "https://www.wanted.co.kr/wd/397776",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/1ad726fa4a9d.png"
+  },
+  {
+   "id": "wanted:398968",
+   "source": "wanted",
+   "title": "AI Product Engineer (연차 무관)",
+   "company": "아크포인트",
+   "url": "https://www.wanted.co.kr/wd/398968",
+   "cats": [
+    "product",
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/fe3ca79e75cd.png"
+  },
+  {
+   "id": "wanted:399610",
+   "source": "wanted",
+   "title": "[SwiftMR] AI Research Scientist (병역특례 지원 가능)",
+   "company": "에어스메디컬",
+   "url": "https://www.wanted.co.kr/wd/399610",
+   "cats": [
+    "ios",
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/1531b5e55b39.png"
+  },
+  {
+   "id": "wanted:400158",
+   "source": "wanted",
+   "title": "AI 데이터센터 인프라 구축·유지보수 엔지니어",
+   "company": "씨이랩",
+   "url": "https://www.wanted.co.kr/wd/400158",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/371b72d2053e.png"
+  },
+  {
+   "id": "wanted:400343",
+   "source": "wanted",
+   "title": "[인턴] Backend Engineer - Applied AI",
+   "company": "디써클",
+   "url": "https://www.wanted.co.kr/wd/400343",
+   "cats": [
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/c76b963030c2.png"
+  },
+  {
+   "id": "wanted:400682",
+   "source": "wanted",
+   "title": "DevOps 엔지니어 (FDE)",
+   "company": "인포그랩",
+   "url": "https://www.wanted.co.kr/wd/400682",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/032265115f76.png"
+  },
+  {
+   "id": "wanted:400683",
+   "source": "wanted",
+   "title": "AI 워크플로 자동화 엔지니어",
+   "company": "인포그랩",
+   "url": "https://www.wanted.co.kr/wd/400683",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/032265115f76.png"
+  },
+  {
+   "id": "wanted:400762",
+   "source": "wanted",
+   "title": "AI 에이전트 풀스택 개발자 (영어 필수)",
+   "company": "스카이앤드",
+   "url": "https://www.wanted.co.kr/wd/400762",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강서구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "wanted:400835",
+   "source": "wanted",
+   "title": "Environment, Health and Safety (EHS) Lead, Apple Retail - Korea",
+   "company": "애플(Apple)",
+   "url": "https://www.wanted.co.kr/wd/400835",
+   "cats": [
+    "ios"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/ebf310ef6a97.png"
+  },
+  {
+   "id": "wanted:400841",
+   "source": "wanted",
+   "title": "[R&D 센터] AI System Engineer - AI 엔지니어",
+   "company": "와따에이아이",
+   "url": "https://www.wanted.co.kr/wd/400841",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/7eef20100b15.png"
+  },
+  {
+   "id": "wanted:400873",
+   "source": "wanted",
+   "title": "Security Research Engineer (AI Security)",
+   "company": "셀렉트스타",
+   "url": "https://www.wanted.co.kr/wd/400873",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/9d885fd3062b.png"
+  },
+  {
+   "id": "wanted:400881",
+   "source": "wanted",
+   "title": "[NetsPresso] AI Engineer",
+   "company": "노타(Nota)",
+   "url": "https://www.wanted.co.kr/wd/400881",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/ba0dcf0385bb.png"
+  },
+  {
+   "id": "wanted:400894",
+   "source": "wanted",
+   "title": "FDE(Forward Deployed Engineer)/ 5년 이상",
+   "company": "퍼플아이오",
+   "url": "https://www.wanted.co.kr/wd/400894",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-13",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/f035e4246c2b.png"
+  },
+  {
+   "id": "wanted:400908",
+   "source": "wanted",
+   "title": "사업운영팀 AI/AX 개발자 (2년 이상)",
+   "company": "원정대",
+   "url": "https://www.wanted.co.kr/wd/400908",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 금천구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/095029cc4a70.png"
+  },
+  {
+   "id": "wanted:400934",
+   "source": "wanted",
+   "title": "Security Engineer (취약점 진단·모의해킹·AI 보안)",
+   "company": "씨제이이엔엠(CJ ENM)",
+   "url": "https://www.wanted.co.kr/wd/400934",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/411f40e81038.png"
+  },
+  {
+   "id": "wanted:400940",
+   "source": "wanted",
+   "title": "AI/ML - LLM/LMM Post-training Researcher",
+   "company": "사이오닉에이아이",
+   "url": "https://www.wanted.co.kr/wd/400940",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/3f9108dfa3dd.png"
+  },
+  {
+   "id": "wanted:400962",
+   "source": "wanted",
+   "title": "Flutter Developer",
+   "company": "더스윙",
+   "url": "https://www.wanted.co.kr/wd/400962",
+   "cats": [
+    "mobile"
+   ],
+   "level": "senior",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/cc1db784785a.png"
+  },
+  {
+   "id": "wanted:400969",
+   "source": "wanted",
+   "title": "Senior AI Engineer (LLM / NLP / MLOps)",
+   "company": "워트인텔리전스",
+   "url": "https://www.wanted.co.kr/wd/400969",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/821e79b59410.png"
+  },
+  {
+   "id": "wanted:400971",
+   "source": "wanted",
+   "title": "AI Data Engineer (5년 이상)",
+   "company": "워트인텔리전스",
+   "url": "https://www.wanted.co.kr/wd/400971",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/821e79b59410.png"
+  },
+  {
+   "id": "wanted:401020",
+   "source": "wanted",
+   "title": "AI 엔지니어",
+   "company": "나이트엘프",
+   "url": "https://www.wanted.co.kr/wd/401020",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/4f5fb477b86c.png"
+  },
+  {
+   "id": "wanted:401078",
+   "source": "wanted",
+   "title": "AI Agent Engineer(금융 도메인)",
+   "company": "애자일소다",
+   "url": "https://www.wanted.co.kr/wd/401078",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2027-01-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/daeb03b7ad0b.png"
+  },
+  {
+   "id": "wanted:401088",
+   "source": "wanted",
+   "title": "AI 솔루션 운영 엔지니어(AI Field Engineer)",
+   "company": "한국딥러닝",
+   "url": "https://www.wanted.co.kr/wd/401088",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/d5de7ac2cfcc.png"
+  },
+  {
+   "id": "wanted:401125",
+   "source": "wanted",
+   "title": "AI 엔지니어 업무 담당자",
+   "company": "비투엔",
+   "url": "https://www.wanted.co.kr/wd/401125",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": "2026-12-11",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/e845e3972db6.png"
+  },
+  {
+   "id": "wanted:401151",
+   "source": "wanted",
+   "title": "Forward Deployed Engineer(FDE)",
+   "company": "스펙트라브레인",
+   "url": "https://www.wanted.co.kr/wd/401151",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강서구",
+   "region_key": "서울",
+   "deadline": "2027-03-01",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/8e5f475b2539.png"
+  },
+  {
+   "id": "wanted:401152",
+   "source": "wanted",
+   "title": "백엔드 엔지니어(AWS, Ruby, API, AI)",
+   "company": "큐픽스",
+   "url": "https://www.wanted.co.kr/wd/401152",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/b41beb6886fe.png"
+  },
+  {
+   "id": "wanted:401153",
+   "source": "wanted",
+   "title": "프로덕트 엔지니어 (Product Engineer)",
+   "company": "캐스팅엔",
+   "url": "https://www.wanted.co.kr/wd/401153",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/b906d12d0929.png"
+  },
+  {
+   "id": "wanted:401155",
+   "source": "wanted",
+   "title": "AI Agent Engineer",
+   "company": "스펙트라브레인",
+   "url": "https://www.wanted.co.kr/wd/401155",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강서구",
+   "region_key": "서울",
+   "deadline": "2027-03-01",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/8e5f475b2539.png"
+  },
+  {
+   "id": "wanted:401160",
+   "source": "wanted",
+   "title": "Vision AI Engineer",
+   "company": "스펙트라브레인",
+   "url": "https://www.wanted.co.kr/wd/401160",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강서구",
+   "region_key": "서울",
+   "deadline": "2027-03-01",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/8e5f475b2539.png"
+  },
+  {
+   "id": "wanted:401169",
+   "source": "wanted",
+   "title": "AI Engineer",
+   "company": "몽구스에이아이",
+   "url": "https://www.wanted.co.kr/wd/401169",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": "2027-03-01",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/a00bdca08b4e.png"
+  },
+  {
+   "id": "wanted:401196",
+   "source": "wanted",
+   "title": "[E2E Team] Data-Centric ML Engineer",
+   "company": "모티프드라이브",
+   "url": "https://www.wanted.co.kr/wd/401196",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/fb225d21daf7.png"
+  },
+  {
+   "id": "wanted:401215",
+   "source": "wanted",
+   "title": "Physical AI 플랫폼 개발",
+   "company": "씨메스로보틱스",
+   "url": "https://www.wanted.co.kr/wd/401215",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/eeae799cef13.png"
+  },
+  {
+   "id": "wanted:401221",
+   "source": "wanted",
+   "title": "Physical AI SW Field Engineer(계약직)",
+   "company": "씨메스로보틱스",
+   "url": "https://www.wanted.co.kr/wd/401221",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/eeae799cef13.png"
+  },
+  {
+   "id": "wanted:401223",
+   "source": "wanted",
+   "title": "Physical AI 엔지니어",
+   "company": "씨메스로보틱스",
+   "url": "https://www.wanted.co.kr/wd/401223",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/eeae799cef13.png"
+  },
+  {
+   "id": "wanted:401237",
+   "source": "wanted",
+   "title": "Staff ML Research Engineer, Training Performance",
+   "company": "트웰브랩스(TwelveLabs)",
+   "url": "https://www.wanted.co.kr/wd/401237",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 용산구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/032495c2eab2.png"
+  },
+  {
+   "id": "wanted:401238",
+   "source": "wanted",
+   "title": "[AI Lab] AI Platform Engineer(3년 이상~5년 미만)",
+   "company": "그렙(프로그래머스)",
+   "url": "https://www.wanted.co.kr/wd/401238",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/5ed1a82c92d8.png"
+  },
+  {
+   "id": "wanted:401240",
+   "source": "wanted",
+   "title": "기업부설연구소 영상처리·수치계산·AI 소프트웨어 연구원",
+   "company": "온코소프트",
+   "url": "https://www.wanted.co.kr/wd/401240",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서대문구",
+   "region_key": "서울",
+   "deadline": "2027-03-01",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/d76f3e6abeb5.png"
+  },
+  {
+   "id": "wanted:401250",
+   "source": "wanted",
+   "title": "솔루션 개발자 (AI 농업 솔루션·백엔드)",
+   "company": "로버스(RoversInc.)",
+   "url": "https://www.wanted.co.kr/wd/401250",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": "2027-01-30",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "wanted:401287",
+   "source": "wanted",
+   "title": "AI/ML Engineer",
+   "company": "도르코퍼레이션",
+   "url": "https://www.wanted.co.kr/wd/401287",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/c72f5720cf1a.png"
+  },
+  {
+   "id": "wanted:401329",
+   "source": "wanted",
+   "title": "[AI Frontier Marketing Dept.] AI Native Engineer",
+   "company": "뷰티셀렉션",
+   "url": "https://www.wanted.co.kr/wd/401329",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/f780854000c9.png"
+  },
+  {
+   "id": "wanted:401385",
+   "source": "wanted",
+   "title": "AI 소프트웨어 해외사업개발 매니저(신입)",
+   "company": "뉴로클",
+   "url": "https://www.wanted.co.kr/wd/401385",
+   "cats": [
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 강동구",
+   "region_key": "서울",
+   "deadline": "2026-12-10",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/c81a48d87e3f.png"
+  },
+  {
+   "id": "wanted:401467",
+   "source": "wanted",
+   "title": "데이터 크롤링 및 AI 활용 개발",
+   "company": "콘센트릭스서비스코리아",
+   "url": "https://www.wanted.co.kr/wd/401467",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 용산구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/8d54d1de91c6.png"
+  },
+  {
+   "id": "wanted:401491",
+   "source": "wanted",
+   "title": "AI Infrastructure Engineer (Architecture)",
+   "company": "모티프테크놀로지스",
+   "url": "https://www.wanted.co.kr/wd/401491",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/5d6f8a00c9ef.png"
+  },
+  {
+   "id": "wanted:401492",
+   "source": "wanted",
+   "title": "AI Agent Engineer",
+   "company": "서브원",
+   "url": "https://www.wanted.co.kr/wd/401492",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": "2027-01-04",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/d1c4bf92dce3.png"
+  },
+  {
+   "id": "wanted:401505",
+   "source": "wanted",
+   "title": "[탐색플랫폼실]Product Engineer",
+   "company": "한국신용데이터(KCD)",
+   "url": "https://www.wanted.co.kr/wd/401505",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/1ad726fa4a9d.png"
+  },
+  {
+   "id": "wanted:401588",
+   "source": "wanted",
+   "title": "Senior Agentic AI Engineer (시니어 AI 엔지니어)",
+   "company": "아이제라",
+   "url": "https://www.wanted.co.kr/wd/401588",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 오산시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/a592cd232a13.png"
+  },
+  {
+   "id": "wanted:401625",
+   "source": "wanted",
+   "title": "AI 개발자 정규직(AI 네이티브)",
+   "company": "포커스원",
+   "url": "https://www.wanted.co.kr/wd/401625",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/668a0942fca8.png"
+  },
+  {
+   "id": "wanted:401626",
+   "source": "wanted",
+   "title": "[인턴] AI 개발자 (AI 네이티브)",
+   "company": "포커스원",
+   "url": "https://www.wanted.co.kr/wd/401626",
+   "cats": [
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/668a0942fca8.png"
+  },
+  {
+   "id": "wanted:401651",
+   "source": "wanted",
+   "title": "머신러닝 엔지니어(Machine Learning Engineer)",
+   "company": "오믈렛",
+   "url": "https://www.wanted.co.kr/wd/401651",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/2cb87eacf784.png"
+  },
+  {
+   "id": "wanted:401789",
+   "source": "wanted",
+   "title": "Applied AI Engineer, Startups (Korean-speaking)",
+   "company": "오픈에이아이(OpenAI)",
+   "url": "https://www.wanted.co.kr/wd/401789",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/fdd3a7dd549f.png"
+  },
+  {
+   "id": "wanted:401797",
+   "source": "wanted",
+   "title": "Principal Engineer, Solutions Architecture - AI Infrastructure",
+   "company": "델(Dell)",
+   "url": "https://www.wanted.co.kr/wd/401797",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/b52c68cb4ab7.png"
+  },
+  {
+   "id": "wanted:401824",
+   "source": "wanted",
+   "title": "[SK on] SK온 제조 AI / ML Ops Engineer (MLOps / DevOps)",
+   "company": "에스케이그룹 (SK)",
+   "url": "https://www.wanted.co.kr/wd/401824",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/f6bef503b51e.png"
+  },
+  {
+   "id": "wanted:401844",
+   "source": "wanted",
+   "title": "Founding Full-Stack AI Engineer",
+   "company": "풀리",
+   "url": "https://www.wanted.co.kr/wd/401844",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 관악구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/bac28f1f0934.png"
+  },
+  {
+   "id": "wanted:401856",
+   "source": "wanted",
+   "title": "AI 딥러닝 연구원 (박사/석사 전문연구요원 가능)",
+   "company": "뉴로클",
+   "url": "https://www.wanted.co.kr/wd/401856",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강동구",
+   "region_key": "서울",
+   "deadline": "2026-12-10",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/c81a48d87e3f.png"
+  },
+  {
+   "id": "wanted:401898",
+   "source": "wanted",
+   "title": "ML Platform Engineer",
+   "company": "지마켓",
+   "url": "https://www.wanted.co.kr/wd/401898",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 성동구",
+   "region_key": "서울",
+   "deadline": "2026-12-17",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478690"
+    }
+   ],
+   "logo": "logos/03d08e52be92.png"
+  },
+  {
+   "id": "wanted:401915",
+   "source": "wanted",
+   "title": "AI엔지니어 BE (3년 이상)",
+   "company": "비큐에이아이",
+   "url": "https://www.wanted.co.kr/wd/401915",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 중구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/6f2e7d6308f7.png"
+  },
+  {
+   "id": "wanted:401966",
+   "source": "wanted",
+   "title": "[인턴]Product Engineer",
+   "company": "플랜핏",
+   "url": "https://www.wanted.co.kr/wd/401966",
+   "cats": [
+    "product"
+   ],
+   "level": "junior",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/b746ce25b01d.png"
+  },
+  {
+   "id": "wanted:402005",
+   "source": "wanted",
+   "title": "Staff Backend Engineer(GST Product Engineering)",
+   "company": "쿠팡",
+   "url": "https://www.wanted.co.kr/wd/402005",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 광진구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/73816cb891a4.png"
+  },
+  {
    "id": "jasoseol:107497-435861",
    "source": "jasoseol",
    "title": "2027년 상반기 채용 연계형 신입인턴 채용 · Cloud Architect (인턴)",
@@ -359,6 +3041,136 @@
    "last_seen": "2026-12-04",
    "stale": false,
    "logo": "logos/9e61c6d2fb60.png"
+  },
+  {
+   "id": "jasoseol:107518-435939",
+   "source": "jasoseol",
+   "title": "2027년 상반기 신입 채용 · 파워트레인 제어시스템 개발 및 검증",
+   "company": "현대케피코",
+   "url": "https://jasoseol.com/recruit/107518",
+   "cats": [
+    "dev"
+   ],
+   "level": "any",
+   "region": null,
+   "region_key": null,
+   "deadline": "2026-12-20",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/a651d9e609a0.png"
+  },
+  {
+   "id": "jasoseol:107546-435993",
+   "source": "jasoseol",
+   "title": "2026년 12월 신입 채용, SI Future-Ship 모집 · SW - 임베디드 (학사)",
+   "company": "쎄트렉아이",
+   "url": "https://jasoseol.com/recruit/107546",
+   "cats": [
+    "dev"
+   ],
+   "level": "any",
+   "region": null,
+   "region_key": null,
+   "deadline": "2026-12-20",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/4ee155cf2ba0.png"
+  },
+  {
+   "id": "jasoseol:107546-435994",
+   "source": "jasoseol",
+   "title": "2026년 12월 신입 채용, SI Future-Ship 모집 · SW - DBA (학사)",
+   "company": "쎄트렉아이",
+   "url": "https://jasoseol.com/recruit/107546",
+   "cats": [
+    "dev"
+   ],
+   "level": "any",
+   "region": null,
+   "region_key": null,
+   "deadline": "2026-12-20",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/4ee155cf2ba0.png"
+  },
+  {
+   "id": "jasoseol:107546-435996",
+   "source": "jasoseol",
+   "title": "2026년 12월 신입 채용, SI Future-Ship 모집 · SW - 비행제어 (석/박사)",
+   "company": "쎄트렉아이",
+   "url": "https://jasoseol.com/recruit/107546",
+   "cats": [
+    "dev"
+   ],
+   "level": "any",
+   "region": null,
+   "region_key": null,
+   "deadline": "2026-12-20",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": true,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/4ee155cf2ba0.png"
+  },
+  {
+   "id": "jobkorea:50472176",
+   "source": "jobkorea",
+   "title": "[웍스피어] ML Engineer (5년이상)",
+   "company": "웍스피어(유)",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472176",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "포털·컨텐츠·커뮤니티, AI/ML엔지니어",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/8d399c559305.png"
   },
   {
    "id": "jobkorea:50477507",
@@ -413,32 +3225,6 @@
    "logo": null
   },
   {
-   "id": "jobkorea:50478690",
-   "source": "jobkorea",
-   "title": "ML Platform Engineer",
-   "company": "㈜지마켓",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478690",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 성동구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": false,
-   "bigco": true,
-   "sector": "쇼핑몰·오픈마켓·소셜커머스, AI/ML엔지니어, AI/ML연구원, MLOps엔지니어",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/03d08e52be92.png"
-  },
-  {
    "id": "jobkorea:50479279",
    "source": "jobkorea",
    "title": "Forward Deployed Engineer",
@@ -489,6 +3275,32 @@
    "last_seen": "2026-12-04",
    "stale": false,
    "logo": null
+  },
+  {
+   "id": "jobkorea:50479920",
+   "source": "jobkorea",
+   "title": "AI Agent·RAG 데이터 엔지니어 및 데이터 구축 담당자 채용",
+   "company": "㈜스피링크",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479920",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 이천시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "IT컨설팅, 데이터엔지니어",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/cc8100c6e8ad.png"
   },
   {
    "id": "jobkorea:50480070",
@@ -570,110 +3382,6 @@
    "logo": "logos/41334e1c10f0.png"
   },
   {
-   "id": "jobkorea:50481363",
-   "source": "jobkorea",
-   "title": "Security Engineer - 인프라 (보안, Detection & Response)",
-   "company": "(주)당근마켓",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481363",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": false,
-   "bigco": true,
-   "sector": "모바일·APP, 보안엔지니어",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/8ab23d63d0df.png"
-  },
-  {
-   "id": "jobkorea:50481582",
-   "source": "jobkorea",
-   "title": "Site Reliability Engineer - 인프라 (클러스터)",
-   "company": "(주)당근마켓",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481582",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": false,
-   "bigco": true,
-   "sector": "모바일·APP, 시스템엔지니어, AI/ML엔지니어, AI서비스개발자",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/8ab23d63d0df.png"
-  },
-  {
-   "id": "jobkorea:50481608",
-   "source": "jobkorea",
-   "title": "Software Engineer, Backend - Content & User Understanding",
-   "company": "(주)당근마켓",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481608",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": false,
-   "bigco": true,
-   "sector": "모바일·APP, 백엔드개발자, 소프트웨어개발자",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/8ab23d63d0df.png"
-  },
-  {
-   "id": "jobkorea:50481779",
-   "source": "jobkorea",
-   "title": "업계 최고 수준 AI 경영지원 특기 Builder (경영지원) (급구)",
-   "company": "㈜도슨티",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481779",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 관악구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": false,
-   "bigco": false,
-   "sector": "포털·컨텐츠·커뮤니티, 인사담당자",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
    "id": "jobkorea:50481788",
    "source": "jobkorea",
    "title": "업계 최고 수준 AI 개발 특기 AI-native Builder(개발자)",
@@ -700,32 +3408,6 @@
    "logo": null
   },
   {
-   "id": "jobkorea:50481828",
-   "source": "jobkorea",
-   "title": "[세마역/AI 툴 지원] 이커머스 프로세스 자동화 및 사내 시스템 개발자",
-   "company": "㈜대한몰",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481828",
-   "cats": [
-    "ai"
-   ],
-   "level": "junior",
-   "region": "경기 오산시 외 5",
-   "region_key": "경기",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-04",
-   "public": false,
-   "bigco": false,
-   "sector": "쇼핑몰·오픈마켓·소셜커머스, 웹개발자, 시스템엔지니어, AI서비스개발자",
-   "employment_type": null,
-   "salary": "연봉 3,000~5,000만원",
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/e2cc0b8e7a8a.png"
-  },
-  {
    "id": "jobkorea:50482053",
    "source": "jobkorea",
    "title": "[개발팀] AI 개발자 (AI Engineer · Research)",
@@ -749,7 +3431,7 @@
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "stale": false,
-   "logo": null
+   "logo": "logos/2232c61eda00.png"
   },
   {
    "id": "jobkorea:50482428",
@@ -779,30 +3461,420 @@
    "logo": null
   },
   {
-   "id": "jobkorea:50482464",
+   "id": "jobkorea:50483944",
    "source": "jobkorea",
-   "title": "[신입/경력] 제조 AI 프로젝트 엔지니어(FDE) 추가 채용",
-   "company": "㈜컨포트랩",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482464",
+   "title": "AI 엔지니어 채용(신입/경력)",
+   "company": "㈜애니파이브",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50483944",
    "cats": [
     "ai"
    ],
    "level": "any",
-   "region": "서울 송파구",
+   "region": "서울 구로구",
    "region_key": "서울",
    "deadline": null,
    "deadline_text": null,
    "posted": "2026-12-04",
    "public": false,
    "bigco": false,
-   "sector": "솔루션·SI·CRM·ERP, PL·PM·PO, AI/ML엔지니어, AI기획자",
+   "sector": "솔루션·SI·CRM·ERP, 소프트웨어개발자, AI/ML엔지니어, AI서비스개발자",
    "employment_type": null,
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "stale": false,
-   "logo": "logos/8c4bf75e3606.png"
+   "logo": "logos/e9277ae0f65f.png"
+  },
+  {
+   "id": "jobkorea:50485111",
+   "source": "jobkorea",
+   "title": "[지뉴소프트/연구소] AI 연구원 채용 (HSI Vision, AI Agent)",
+   "company": "㈜지뉴소프트",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50485111",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "솔루션·SI·CRM·ERP, 데이터사이언티스트, AI/ML연구원, AI서비스개발자",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "jobkorea:50485523",
+   "source": "jobkorea",
+   "title": "[인사이트에이아이] AI 기반 개발 및 Data Engineer 채용 (신입·경력)",
+   "company": "㈜인사이트에이아이",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50485523",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "솔루션·SI·CRM·ERP, 백엔드개발자, 웹개발자, 데이터엔지니어",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/700f2497f4e3.png"
+  },
+  {
+   "id": "jobkorea:50485571",
+   "source": "jobkorea",
+   "title": "[바잉스퀘어] 머신러닝 엔지니어",
+   "company": "㈜바잉스퀘어",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50485571",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "쇼핑몰·오픈마켓·소셜커머스, 데이터엔지니어, 데이터사이언티스트",
+   "employment_type": null,
+   "salary": "연봉 4,000~6,000만원",
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "jobkorea:50486447",
+   "source": "jobkorea",
+   "title": "AI CCTV 전문엔지니어 모집",
+   "company": "나무아이씨티㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486447",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "경기",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "네트워크·통신서비스, 보안엔지니어",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "jobkorea:50486563",
+   "source": "jobkorea",
+   "title": "[대전] 개발팀 Physical AI (PHM/ML) Engineer 경력직 채용",
+   "company": "㈜컨트로맥스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486563",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "대전 유성구",
+   "region_key": "대전",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "전기·전자·제어, AI/ML엔지니어, AI/ML연구원",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/7b6cd69b8bbe.png"
+  },
+  {
+   "id": "jobkorea:50486624",
+   "source": "jobkorea",
+   "title": "AI 통역 서비스 프론트엔드 개발자 채용(경력3년이상)",
+   "company": "스콘에이아이㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486624",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "모바일·APP, 프론트엔드개발자",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/b88d7633ea39.png"
+  },
+  {
+   "id": "jobkorea:50486774",
+   "source": "jobkorea",
+   "title": "Software Engineer, Backend - 당근페이",
+   "company": "(주)당근마켓",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486774",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": "모바일·APP, 백엔드개발자, 소프트웨어개발자",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/8ab23d63d0df.png"
+  },
+  {
+   "id": "jobkorea:50487228",
+   "source": "jobkorea",
+   "title": "[시청/27년 1월] 금융사 AI Agent 개발 및 운영",
+   "company": "㈜경포씨엔씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487228",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 중구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": "솔루션·SI·CRM·ERP, 백엔드개발자, 웹개발자, 프롬프트엔지니어",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "jobkorea:50487548",
+   "source": "jobkorea",
+   "title": "메트라이프 IT 모바일 앱 개발자 모집(Android / iOS)",
+   "company": "㈜대원씨앤씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487548",
+   "cats": [
+    "ios"
+   ],
+   "level": "senior",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "솔루션·SI·CRM·ERP, 앱개발자",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/28cd7d0410d9.png"
+  },
+  {
+   "id": "jobkorea:50487830",
+   "source": "jobkorea",
+   "title": "[소테리아] MLOps 엔지니어 (GPU 최적화 / AI 모델 서빙) 경력 채용",
+   "company": "㈜소테리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487830",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "반도체·디스플레이·광학, AI/ML엔지니어, MLOps엔지니어",
+   "employment_type": null,
+   "salary": "연봉 4,000~5,000만원",
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/800c4c3a1834.png"
+  },
+  {
+   "id": "jobkorea:50488533",
+   "source": "jobkorea",
+   "title": "[재택근무] iOS 프리랜서 개발자 채용",
+   "company": "㈜위런에듀",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488533",
+   "cats": [
+    "ios"
+   ],
+   "level": "senior",
+   "region": "서울 강서구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "모바일·APP, 앱개발자",
+   "employment_type": "프리랜서",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "jobkorea:50488564",
+   "source": "jobkorea",
+   "title": "[플랜핏] Product Engineer 인턴 채용",
+   "company": "㈜플랜핏",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488564",
+   "cats": [
+    "product"
+   ],
+   "level": "intern",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "솔루션·SI·CRM·ERP, 백엔드개발자, 앱개발자",
+   "employment_type": "인턴",
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/b746ce25b01d.png"
+  },
+  {
+   "id": "jobkorea:50488748",
+   "source": "jobkorea",
+   "title": "AI Research Engineer (Vision & NLP)",
+   "company": "코드비전㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488748",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 마포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "솔루션·SI·CRM·ERP, AI/ML엔지니어, R&D·연구원",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "jobkorea:50489316",
+   "source": "jobkorea",
+   "title": "[AI Frontier Marketing Dept.] ML Engineer",
+   "company": "주식회사 뷰티셀렉션",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50489316",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "생활화학·화장품, AI/ML연구원, MLOps엔지니어, AI서비스개발자",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/f780854000c9.png"
+  },
+  {
+   "id": "jobkorea:50489385",
+   "source": "jobkorea",
+   "title": "[로봇 스타트업] 산업용 비전 AI 연구 개발 엔지니어 경력 채용",
+   "company": "에이딘로보틱스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50489385",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 안양시",
+   "region_key": "경기",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "기계·기계설비, AI/ML엔지니어, AI로봇엔지니어",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/fae13b4e75b3.png"
   },
   {
    "id": "saramin:55738693",
@@ -961,32 +4033,6 @@
    "logo": "logos/37b147e09390.png"
   },
   {
-   "id": "saramin:55743691",
-   "source": "saramin",
-   "title": "주식회사 미라클에이지아이 AI 엔지니어 경력 채용",
-   "company": "주식회사 미라클에이지아이",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743691",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "전북 전주시 덕진구",
-   "region_key": "전북",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "데이터엔지니어, 딥러닝, 머신러닝, AI(인공지능), AI(인공지능)",
-   "employment_type": "계약직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
    "id": "saramin:55743977",
    "source": "saramin",
    "title": "[지마켓/경력] ML Platform Engineer",
@@ -1011,32 +4057,6 @@
    "last_seen": "2026-12-04",
    "stale": false,
    "logo": "logos/03d08e52be92.png"
-  },
-  {
-   "id": "saramin:55744114",
-   "source": "saramin",
-   "title": "[클라우드/AI][잠실SDS] 기술지원 엔지니어 모집",
-   "company": "(주)리버스아이티",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744114",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 송파구",
-   "region_key": "서울",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "기술지원, 클라우드, Kubernetes, AI, SI·시스템통합",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
   },
   {
    "id": "saramin:55744116",
@@ -1117,194 +4137,6 @@
    "logo": null
   },
   {
-   "id": "saramin:55744378",
-   "source": "saramin",
-   "title": "[제약대기업 계열사 IT솔루션기업] 백엔드 엔지니어",
-   "company": "(주)맨토스파워",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744378",
-   "cats": [
-    "product"
-   ],
-   "level": "any",
-   "region": "서울 마포구",
-   "region_key": "서울",
-   "deadline": "2026-12-11",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": true,
-   "sector": "백엔드/서버개발, Node.js, 풀스택, 의약·제약, 바이오",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55744454",
-   "source": "saramin",
-   "title": "생성형 AI 안전&보안 사업개발 (솔루션 영업) (경력 3년이상)",
-   "company": "(주)페스카로",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744454",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 수원시 영통구",
-   "region_key": "경기",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "기술영업, 영업관리, 영업지원, 솔루션기술영업, 영업전략",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55744856",
-   "source": "saramin",
-   "title": "[베스핀글로벌] LLM Engineer(경력)",
-   "company": "베스핀글로벌(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744856",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "채용시",
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "백엔드/서버개발, AI(인공지능), 머신러닝, 프론트엔드, IT컨설팅",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55744884",
-   "source": "saramin",
-   "title": "[쇼니버스] 개발담당 채용 (사내 서비스·업무 자동화·AI)",
-   "company": "(주)쇼니버스",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744884",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시채용",
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "웹개발, AI(인공지능), 데이터엔지니어, 스크립트, 크롤링",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55745204",
-   "source": "saramin",
-   "title": "[베스핀글로벌] GenAI Engineer(경력)",
-   "company": "베스핀글로벌(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745204",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "채용시",
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "SE(시스템엔지니어), AI(인공지능), IT컨설팅",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55745253",
-   "source": "saramin",
-   "title": "Power Platform(앱개발, BI) 엔지니어",
-   "company": "(주)나인닷츠컨설팅",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745253",
-   "cats": [
-    "mobile"
-   ],
-   "level": "senior",
-   "region": "서울 마포구",
-   "region_key": "서울",
-   "deadline": "2027-01-01",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "백엔드/서버개발",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/e873bf73adbd.png"
-  },
-  {
-   "id": "saramin:55745283",
-   "source": "saramin",
-   "title": "AI Agent·RAG 데이터 엔지니어 및 데이터 구축 담당자 채용",
-   "company": "(주)스피링크",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745283",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 이천시",
-   "region_key": "경기",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "AI(인공지능), 데이터엔지니어, 데이터분석가, 챗봇, IT컨설팅",
-   "employment_type": "계약직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479920"
-    }
-   ],
-   "logo": null
-  },
-  {
    "id": "saramin:55745404",
    "source": "saramin",
    "title": "일본 도쿄 / 소프트웨어 신입+경력 개발자 모집(Java, C#, iOS)",
@@ -1363,122 +4195,6 @@
    "logo": "logos/37b147e09390.png"
   },
   {
-   "id": "saramin:55746043",
-   "source": "saramin",
-   "title": "(주)제우스 로봇 AI S/W 개발 담당자 모집",
-   "company": "(주)제우스",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746043",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 화성시",
-   "region_key": "경기",
-   "deadline": "2026-12-13",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "AI(인공지능), S/W, AI(인공지능), 로봇엔지니어, 로봇설계",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55746859",
-   "source": "saramin",
-   "title": "모바일 카메라 화질 튜닝 엔지니어(신입)",
-   "company": "(주)브라이센코리아",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746859",
-   "cats": [
-    "mobile"
-   ],
-   "level": "junior",
-   "region": "경기 수원시 팔달구",
-   "region_key": "경기",
-   "deadline": null,
-   "deadline_text": "채용시",
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "데이터엔지니어, 이미지프로세싱, 솔루션업체",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481405"
-    }
-   ],
-   "logo": null
-  },
-  {
-   "id": "saramin:55747044",
-   "source": "saramin",
-   "title": "[시차출퇴근제] AI Engineer 경력 채용",
-   "company": "비앤에프테크놀로지(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747044",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "대전 유성구",
-   "region_key": "대전",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "AI(인공지능), AI(인공지능), 데이터엔지니어, Python, 딥러닝",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55747123",
-   "source": "saramin",
-   "title": "(주)블루어드 [SAP BTP & Agentic AI 개발자] 채용",
-   "company": "(주)블루어드",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747123",
-   "cats": [
-    "ai"
-   ],
-   "level": "intern",
-   "region": "서울 송파구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "채용시",
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "솔루션, 백엔드/서버개발, AI(인공지능), 데이터엔지니어, Python",
-   "employment_type": "정규직·인턴직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481573"
-    }
-   ],
-   "logo": null
-  },
-  {
    "id": "saramin:55747304",
    "source": "saramin",
    "title": "업계 최고 수준 AI 경영지원 Builder (정부과제·급구)",
@@ -1497,85 +4213,6 @@
    "bigco": false,
    "sector": "회계, 재무, 경리, 경리사무원, 전산회계",
    "employment_type": "정규직·계약직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55747730",
-   "source": "saramin",
-   "title": "[개발팀] AI 개발자 (AI Engineer · Research)",
-   "company": "(주)크리에이트크루",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747730",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "Python, AWS, Docker, MySQL, OpenCV",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55749307",
-   "source": "saramin",
-   "title": "[경력] 기업부설연구소 R&D AI 바이오 플랫폼 연구 개발",
-   "company": "(주)에이펙스이에스씨",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55749307",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 고양시 일산서구",
-   "region_key": "경기",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "백엔드/서버개발, SI개발, ETL, RDBMS, S/W",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55751244",
-   "source": "saramin",
-   "title": "[Telta] AI 프로덕트 엔지니어(AI Product Engineer) 채용",
-   "company": "주식회사텔타(TeltaInc.)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751244",
-   "cats": [
-    "product",
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "백엔드/서버개발, AI(인공지능), 프론트엔드, 풀스택, 소프트웨어개발",
-   "employment_type": "정규직",
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
@@ -1636,6 +4273,64 @@
    "logo": null
   },
   {
+   "id": "wanted:401343",
+   "source": "wanted",
+   "title": "AX Engineer (FDE)",
+   "company": "지마켓",
+   "url": "https://www.wanted.co.kr/wd/401343",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 성동구",
+   "region_key": "서울",
+   "deadline": "2026-12-16",
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468047"
+    }
+   ],
+   "logo": "logos/03d08e52be92.png"
+  },
+  {
+   "id": "jobkorea:50468541",
+   "source": "jobkorea",
+   "title": "[집반찬연구소] 사내 FDE (풀스택 개발자)",
+   "company": "산너머남촌",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468541",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "인천 서해구",
+   "region_key": "인천",
+   "deadline": null,
+   "deadline_text": null,
+   "posted": "2026-12-04",
+   "public": false,
+   "bigco": false,
+   "sector": "식품가공, 백엔드개발자, 프론트엔드개발자, 웹개발자",
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "stale": false,
+   "logo": "logos/41e5438d1187.png"
+  },
+  {
    "id": "saramin:55668897",
    "source": "saramin",
    "title": "IOS 개발자 경력직 채용",
@@ -1662,110 +4357,6 @@
    "logo": null
   },
   {
-   "id": "saramin:55734302",
-   "source": "saramin",
-   "title": "신양금속공업(주) 각 부문 경력/신입사원 채용",
-   "company": "신양금속공업(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734302",
-   "cats": [
-    "dev"
-   ],
-   "level": "any",
-   "region": "경기 안산시 단원구 외",
-   "region_key": "경기",
-   "deadline": "2026-12-09",
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": true,
-   "bigco": false,
-   "sector": "백엔드/서버개발, 네트워크, ERP, Java, Javascript",
-   "employment_type": "정규직",
-   "salary": "면접 후 협의",
-   "group": "신양금속공업그룹",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "jobkorea:50468047",
-   "source": "jobkorea",
-   "title": "AX Engineer (FDE)",
-   "company": "㈜지마켓",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468047",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 성동구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": true,
-   "sector": "쇼핑몰·오픈마켓·소셜커머스, 백엔드개발자, 소프트웨어개발자, AI/ML엔지니어",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/03d08e52be92.png"
-  },
-  {
-   "id": "jobkorea:50468541",
-   "source": "jobkorea",
-   "title": "사내 FDE (풀스택 개발자)",
-   "company": "산너머남촌",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468541",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "인천 서해구",
-   "region_key": "인천",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "식품가공, 백엔드개발자, 프론트엔드개발자, 웹개발자",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/41e5438d1187.png"
-  },
-  {
-   "id": "jobkorea:50468949",
-   "source": "jobkorea",
-   "title": "금융사 안드로이드/ios /하이브리드 중/고급 인력 구합니다",
-   "company": "㈜성우정보",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468949",
-   "cats": [
-    "ios"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": false,
-   "sector": "솔루션·SI·CRM·ERP, 앱개발자",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/ca50493c1d47.png"
-  },
-  {
    "id": "jobkorea:50470418",
    "source": "jobkorea",
    "title": "하이브리드 앱 개발자 채용 공고",
@@ -1790,32 +4381,6 @@
    "last_seen": "2026-12-04",
    "stale": false,
    "logo": "logos/c8dac90397e4.png"
-  },
-  {
-   "id": "jobkorea:50473493",
-   "source": "jobkorea",
-   "title": "Software Engineer, Backend (채용전환형 인턴) - 피드 인프라",
-   "company": "(주)당근마켓",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50473493",
-   "cats": [
-    "product"
-   ],
-   "level": "intern",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-03",
-   "public": false,
-   "bigco": true,
-   "sector": "모바일·APP, 백엔드개발자, 소프트웨어개발자",
-   "employment_type": "인턴",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/8ab23d63d0df.png"
   },
   {
    "id": "jobkorea:50474006",
@@ -1919,59 +4484,13 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04",
    "stale": false,
+   "also": [
+    {
+     "source": "wanted",
+     "url": "https://www.wanted.co.kr/wd/401943"
+    }
+   ],
    "logo": "logos/e3160254b7e7.png"
-  },
-  {
-   "id": "saramin:55730941",
-   "source": "saramin",
-   "title": "AI엔지니어  대리(과장)~차(부)장급 경력사원 모집",
-   "company": "(주) 케인앤클루컨설팅",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730941",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": "2026-12-17",
-   "deadline_text": null,
-   "posted": "2026-12-02",
-   "public": false,
-   "bigco": false,
-   "sector": "SE(시스템엔지니어), BI 엔지니어, PO(프로덕트오너), 기술지원, 정보보안",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55730946",
-   "source": "saramin",
-   "title": "AI Research Engineer (ML/LLM Service Engineering) 경력모집",
-   "company": "(주) 케인앤클루컨설팅",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730946",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 용인시 처인구",
-   "region_key": "경기",
-   "deadline": "2026-12-17",
-   "deadline_text": null,
-   "posted": "2026-12-02",
-   "public": false,
-   "bigco": false,
-   "sector": "SE(시스템엔지니어), BI 엔지니어, PO(프로덕트오너), 기술지원, 정보보안",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
   },
   {
    "id": "saramin:55731518",
@@ -2048,7 +4567,7 @@
    "posted": "2026-12-02",
    "public": false,
    "bigco": false,
-   "sector": "웹개발, 웹마스터, 프론트엔드, 마케팅기획, 콘텐츠기획",
+   "sector": "웹개발, 콘텐츠기획, 웹마스터, 프론트엔드, 마케팅기획",
    "employment_type": "정규직",
    "salary": null,
    "group": null,
@@ -2262,7 +4781,7 @@
    "posted": "2026-12-01",
    "public": false,
    "bigco": false,
-   "sector": "솔루션, S/W, 데이터엔지니어, 웹개발, 프론트엔드",
+   "sector": "S/W, 솔루션, 데이터엔지니어, 웹개발, 프론트엔드",
    "employment_type": "정규직",
    "salary": null,
    "group": null,
@@ -2610,32 +5129,6 @@
    "logo": "logos/3c20ecc6401b.png"
   },
   {
-   "id": "jobkorea:50467548",
-   "source": "jobkorea",
-   "title": "[AI Frontier Marketing Dept.] AI Native Engineer",
-   "company": "주식회사 뷰티셀렉션",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467548",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": null,
-   "posted": "2026-12-01",
-   "public": false,
-   "bigco": false,
-   "sector": "생활화학·화장품, AI/ML엔지니어, MLOps엔지니어, AI서비스개발자",
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": "logos/f780854000c9.png"
-  },
-  {
    "id": "saramin:55707781",
    "source": "saramin",
    "title": "[(주)아이젝스] 안드로이드&ios 개발자 채용 공고",
@@ -2804,32 +5297,6 @@
    "logo": "logos/c71bc2e8ec6a.png"
   },
   {
-   "id": "saramin:55703376",
-   "source": "saramin",
-   "title": "2026 (주)아이플 AI 개발자 정규직 채용",
-   "company": "(주)아이플",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703376",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "전남광주 북구",
-   "region_key": "전남",
-   "deadline": "2026-12-30",
-   "deadline_text": null,
-   "posted": "2026-11-30",
-   "public": false,
-   "bigco": false,
-   "sector": "Java, 백엔드/서버개발, 솔루션, AI(인공지능), Python",
-   "employment_type": "정규직·계약직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
    "id": "saramin:55703520",
    "source": "saramin",
    "title": "00기업 IOS 개발 및 기능 추가 / 자바, 앱 / 강남권(상주)",
@@ -2988,7 +5455,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/570171d6a5c0.png"
   },
   {
@@ -3014,60 +5481,8 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/570171d6a5c0.png"
-  },
-  {
-   "id": "wanted:386742",
-   "source": "wanted",
-   "title": "(Senior) Forward Deployed AI Engineer, South Korea - BCG X",
-   "company": "보스턴컨설팅그룹(BCG)",
-   "url": "https://www.wanted.co.kr/wd/386742",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/49ffebb97c29.png"
-  },
-  {
-   "id": "wanted:386743",
-   "source": "wanted",
-   "title": "Lead Forward Deployed AI Engineer, South Korea - BCG X",
-   "company": "보스턴컨설팅그룹(BCG)",
-   "url": "https://www.wanted.co.kr/wd/386743",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/49ffebb97c29.png"
   },
   {
    "id": "wanted:395409",
@@ -3092,7 +5507,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/74f1e839e545.png"
   },
   {
@@ -3118,7 +5533,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ad127c7c9881.png"
   },
   {
@@ -3133,7 +5548,7 @@
    "level": "senior",
    "region": "서울 성동구",
    "region_key": "서울",
-   "deadline": "2026-12-06",
+   "deadline": "2026-12-13",
    "deadline_text": null,
    "posted": "2026-11-29",
    "public": false,
@@ -3144,7 +5559,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7e5efb27f736.png"
   },
   {
@@ -3170,7 +5585,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7a22fb1d67f7.png"
   },
   {
@@ -3196,7 +5611,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7a22fb1d67f7.png"
   },
   {
@@ -3222,7 +5637,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/57e72bbcc5d7.png"
   },
   {
@@ -3248,7 +5663,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b873c9434ad0.png"
   },
   {
@@ -3274,7 +5689,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/06677887fef3.png"
   },
   {
@@ -3301,7 +5716,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e38b37e59cd8.png"
   },
   {
@@ -3327,7 +5742,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7f7b7da1deb6.png"
   },
   {
@@ -3353,7 +5768,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e9e37137c321.png"
   },
   {
@@ -3379,13 +5794,13 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/910c586675b4.png"
   },
   {
    "id": "wanted:400289",
    "source": "wanted",
-   "title": "Product Engineer",
+   "title": "Product Engineer(3~5년차)",
    "company": "팀매버릭스",
    "url": "https://www.wanted.co.kr/wd/400289",
    "cats": [
@@ -3405,7 +5820,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/9ec5ab858412.png"
   },
   {
@@ -3431,7 +5846,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
@@ -3457,7 +5872,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
@@ -3483,7 +5898,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
@@ -3509,7 +5924,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/01d3437c4ba5.png"
   },
   {
@@ -3535,13 +5950,13 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c58cea4c983e.png"
   },
   {
    "id": "wanted:400423",
    "source": "wanted",
-   "title": "[빼기] 환경플랫폼 Senior AI Engineer(컴퓨터 비전, 엣지 AI)",
+   "title": "[빼기] ASIA No.1 환경플랫폼 Senior AI Engineer (AI 서비스 개발, Vision/NLP)",
    "company": "같다(gatda Corp)",
    "url": "https://www.wanted.co.kr/wd/400423",
    "cats": [
@@ -3561,7 +5976,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/3cd38c905aaa.png"
   },
   {
@@ -3587,7 +6002,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/570171d6a5c0.png"
   },
   {
@@ -3613,34 +6028,8 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4b45e2d70e2d.png"
-  },
-  {
-   "id": "wanted:400675",
-   "source": "wanted",
-   "title": "AI엔지니어 BE (3년 이상)",
-   "company": "비큐에이아이",
-   "url": "https://www.wanted.co.kr/wd/400675",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/6f2e7d6308f7.png"
   },
   {
    "id": "wanted:400680",
@@ -3665,7 +6054,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a1e50b92139a.png"
   },
   {
@@ -3691,7 +6080,7 @@
    "group": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "also": [
     {
      "source": "wanted",
@@ -3851,7 +6240,7 @@
    "region_key": "경기",
    "deadline": "2026-12-10",
    "deadline_text": null,
-   "posted": "2026-11-30",
+   "posted": "2026-12-04",
    "public": false,
    "bigco": false,
    "sector": "SI개발, SI·시스템통합",
@@ -3886,24 +6275,8 @@
    "group": null,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443347"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443347"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443347"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443347"
-    },
     {
      "source": "jobkorea",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443347"
@@ -4321,7 +6694,7 @@
    "region_key": "서울",
    "deadline": "2026-12-08",
    "deadline_text": null,
-   "posted": "2026-12-03",
+   "posted": "2026-12-04",
    "public": false,
    "bigco": false,
    "sector": "데이터엔지니어, 데이터라벨링, 데이터마이닝, 빅데이터, AI(인공지능)",
@@ -4482,32 +6855,6 @@
    "logo": null
   },
   {
-   "id": "wanted:366636",
-   "source": "wanted",
-   "title": "Software Solution Engineer – Cloud & AI",
-   "company": "마이크로소프트(Microsoft)",
-   "url": "https://www.wanted.co.kr/wd/366636",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 종로구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-25",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/b699aa20b204.png"
-  },
-  {
    "id": "wanted:374303",
    "source": "wanted",
    "title": "Product Engineer (프로덕트 엔지니어)",
@@ -4530,7 +6877,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/8cbf9fb88ad9.png"
   },
   {
@@ -4556,7 +6903,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0bc1a679fa5e.png"
   },
   {
@@ -4582,34 +6929,8 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0bc1a679fa5e.png"
-  },
-  {
-   "id": "wanted:399287",
-   "source": "wanted",
-   "title": "프로덕트 엔지니어",
-   "company": "서버키트",
-   "url": "https://www.wanted.co.kr/wd/399287",
-   "cats": [
-    "product"
-   ],
-   "level": "any",
-   "region": "경기 김포시",
-   "region_key": "경기",
-   "deadline": "2026-12-19",
-   "deadline_text": null,
-   "posted": "2026-11-25",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": null
   },
   {
    "id": "wanted:399506",
@@ -4634,7 +6955,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4bd2ed61b659.png"
   },
   {
@@ -4660,7 +6981,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0bc1a679fa5e.png"
   },
   {
@@ -4686,7 +7007,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/d69030889561.png"
   },
   {
@@ -4713,7 +7034,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/38b4c24714c2.png"
   },
   {
@@ -4739,7 +7060,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/9a36348f6db9.png"
   },
   {
@@ -4765,7 +7086,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/d3feaadfb2c8.png"
   },
   {
@@ -4791,7 +7112,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/83c52795d446.png"
   },
   {
@@ -4817,7 +7138,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/772ede12a1cb.png"
   },
   {
@@ -4843,7 +7164,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/19c8f6862024.png"
   },
   {
@@ -4869,7 +7190,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
@@ -4895,7 +7216,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/eda377c04a58.png"
   },
   {
@@ -4921,7 +7242,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4b2a31e59b16.png"
   },
   {
@@ -4947,7 +7268,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7eb78b45fc84.png"
   },
   {
@@ -4973,7 +7294,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e3afff30fb20.png"
   },
   {
@@ -4999,7 +7320,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/565e20d7ed01.png"
   },
   {
@@ -5025,7 +7346,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/299981d2cd16.png"
   },
   {
@@ -5051,7 +7372,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/299981d2cd16.png"
   },
   {
@@ -5077,7 +7398,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/622c22a06f33.png"
   },
   {
@@ -5103,7 +7424,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/299981d2cd16.png"
   },
   {
@@ -5129,7 +7450,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/299981d2cd16.png"
   },
   {
@@ -5155,7 +7476,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e0d7b45b7253.png"
   },
   {
@@ -5181,7 +7502,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/9b4a15df1046.png"
   },
   {
@@ -5207,7 +7528,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/10baef6d0a1a.png"
   },
   {
@@ -5233,7 +7554,7 @@
    "group": null,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/f6bef503b51e.png"
   },
   {
@@ -5373,58 +7694,6 @@
    "logo": "logos/7a22fb1d67f7.png"
   },
   {
-   "id": "saramin:55645939",
-   "source": "saramin",
-   "title": "로보틱스 스타트업 - 웨어러블 로봇 모바일 앱 개발자 (Sr.)",
-   "company": "엔터웨이파트너스",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55645939",
-   "cats": [
-    "ios"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-08",
-   "deadline_text": null,
-   "posted": "2026-11-23",
-   "public": false,
-   "bigco": false,
-   "sector": "iOS, Android, 앱개발, Flutter, 메카트로닉스",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
-   "id": "saramin:55645951",
-   "source": "saramin",
-   "title": "로보틱스 스타트업 - 웨어러블 로봇 모바일 앱 개발자 (Jr.)",
-   "company": "엔터웨이파트너스",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55645951",
-   "cats": [
-    "ios"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-08",
-   "deadline_text": null,
-   "posted": "2026-11-23",
-   "public": false,
-   "bigco": false,
-   "sector": "iOS, Android, 앱개발, Flutter, 메카트로닉스",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04",
-   "stale": false,
-   "logo": null
-  },
-  {
    "id": "saramin:55648979",
    "source": "saramin",
    "title": "[AI 로보틱스 기술 강소기업] 프론트엔드 개발자",
@@ -5467,7 +7736,7 @@
    "posted": "2026-11-23",
    "public": false,
    "bigco": false,
-   "sector": "SE(시스템엔지니어), SI개발, 백엔드/서버개발, IT컨설팅, 챗봇",
+   "sector": "SE(시스템엔지니어), 백엔드/서버개발, IT컨설팅, SI개발, 챗봇",
    "employment_type": "정규직",
    "salary": null,
    "group": null,
@@ -5713,7 +7982,7 @@
    "posted": "2026-11-23",
    "public": false,
    "bigco": false,
-   "sector": "솔루션, S/W, C++, C언어, Python",
+   "sector": "S/W, 솔루션, C++, C언어, Python",
    "employment_type": "정규직",
    "salary": null,
    "group": null,
@@ -5721,58 +7990,6 @@
    "last_seen": "2026-12-04",
    "stale": false,
    "logo": "logos/7fd6316a8b8b.png"
-  },
-  {
-   "id": "wanted:248923",
-   "source": "wanted",
-   "title": "프로덕트 엔지니어",
-   "company": "체카",
-   "url": "https://www.wanted.co.kr/wd/248923",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "경기 수원시",
-   "region_key": "경기",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/774a4790c87d.png"
-  },
-  {
-   "id": "wanted:262642",
-   "source": "wanted",
-   "title": "플랫폼 서비스 앱 개발자 (React Native)",
-   "company": "엠피에이지(MPAG)",
-   "url": "https://www.wanted.co.kr/wd/262642",
-   "cats": [
-    "mobile"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/a391ae5afff6.png"
   },
   {
    "id": "wanted:281136",
@@ -5797,7 +8014,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/24bb4beeec79.png"
   },
   {
@@ -5823,7 +8040,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/6129d85a4030.png"
   },
   {
@@ -5849,13 +8066,13 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/9669665998c2.png"
   },
   {
    "id": "wanted:335808",
    "source": "wanted",
-   "title": "AI Driven Product Engineer (AI 드리븐 프로덕트 개발자/2년 이상)",
+   "title": "AI Driven Product Engineer (AI 드리븐 프로덕트 개발자)",
    "company": "제이앤피메디(JNPMEDI)",
    "url": "https://www.wanted.co.kr/wd/335808",
    "cats": [
@@ -5876,7 +8093,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/722e15af40e4.png"
   },
   {
@@ -5902,7 +8119,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -5928,7 +8145,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/bd99e51e4b04.png"
   },
   {
@@ -5954,7 +8171,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/622c22a06f33.png"
   },
   {
@@ -5980,7 +8197,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e3943277a593.png"
   },
   {
@@ -6006,7 +8223,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a64d4d7e5d15.png"
   },
   {
@@ -6032,7 +8249,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/f7911ff1aed8.png"
   },
   {
@@ -6058,7 +8275,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/f7911ff1aed8.png"
   },
   {
@@ -6084,7 +8301,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -6110,7 +8327,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/2a48211b99e7.png"
   },
   {
@@ -6136,7 +8353,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/f01485870b0b.png"
   },
   {
@@ -6163,7 +8380,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a64d4d7e5d15.png"
   },
   {
@@ -6189,40 +8406,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/622c22a06f33.png",
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461458"
-    }
-   ]
-  },
-  {
-   "id": "wanted:379769",
-   "source": "wanted",
-   "title": "App Lead",
-   "company": "핀다(FINDA)",
-   "url": "https://www.wanted.co.kr/wd/379769",
-   "cats": [
-    "ios"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/2dc0cd8dbf92.png"
+   "stale": false,
+   "logo": "logos/622c22a06f33.png"
   },
   {
    "id": "wanted:380140",
@@ -6247,7 +8432,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/411f40e81038.png"
   },
   {
@@ -6273,7 +8458,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/49dc00476c9e.png"
   },
   {
@@ -6299,7 +8484,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/bf4a3c0ccdcb.png"
   },
   {
@@ -6325,7 +8510,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7afbf64ac991.png"
   },
   {
@@ -6352,7 +8537,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ae658b6b7db2.png"
   },
   {
@@ -6378,7 +8563,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": null
   },
   {
@@ -6404,34 +8589,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/252234434274.png"
-  },
-  {
-   "id": "wanted:386745",
-   "source": "wanted",
-   "title": "Principal (Forward Deployed AI Scientist)",
-   "company": "보스턴컨설팅그룹(BCG)",
-   "url": "https://www.wanted.co.kr/wd/386745",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/49ffebb97c29.png"
   },
   {
    "id": "wanted:387900",
@@ -6456,7 +8615,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/de48e4da9fe1.png"
   },
   {
@@ -6482,7 +8641,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -6509,7 +8668,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/74d7de37e753.png"
   },
   {
@@ -6535,7 +8694,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a11aae4a5b54.png"
   },
   {
@@ -6561,7 +8720,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a11aae4a5b54.png"
   },
   {
@@ -6587,7 +8746,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/73816cb891a4.png"
   },
   {
@@ -6613,7 +8772,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/8fe1c339bd14.png"
   },
   {
@@ -6639,60 +8798,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/8fe1c339bd14.png"
-  },
-  {
-   "id": "wanted:390446",
-   "source": "wanted",
-   "title": "Data Engineer (Platform)",
-   "company": "토스플레이스",
-   "url": "https://www.wanted.co.kr/wd/390446",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/eda377c04a58.png"
-  },
-  {
-   "id": "wanted:390447",
-   "source": "wanted",
-   "title": "Data Engineer (Streaming)",
-   "company": "토스플레이스",
-   "url": "https://www.wanted.co.kr/wd/390447",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/eda377c04a58.png"
   },
   {
    "id": "wanted:390782",
@@ -6717,7 +8824,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/6f44d058936e.png"
   },
   {
@@ -6743,7 +8850,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a0fb143e615b.png"
   },
   {
@@ -6769,34 +8876,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a0fb143e615b.png"
-  },
-  {
-   "id": "wanted:391617",
-   "source": "wanted",
-   "title": "[리퍼센트] AI 프로덕트 빌더",
-   "company": "21세기전파상(리퍼센트)",
-   "url": "https://www.wanted.co.kr/wd/391617",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 성남시",
-   "region_key": "경기",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/33621fc670a4.png"
   },
   {
    "id": "wanted:391677",
@@ -6821,7 +8902,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/49ffebb97c29.png"
   },
   {
@@ -6847,19 +8928,19 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ba0dcf0385bb.png"
   },
   {
    "id": "wanted:392224",
    "source": "wanted",
-   "title": "Senior Software Engineer, Backend — AI Security Platform",
+   "title": "(Senior) Software Engineer, Backend — AI Security Platform",
    "company": "인포시즈",
    "url": "https://www.wanted.co.kr/wd/392224",
    "cats": [
     "ai"
    ],
-   "level": "senior",
+   "level": "any",
    "region": "서울 강남구",
    "region_key": "서울",
    "deadline": null,
@@ -6873,7 +8954,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4b45e2d70e2d.png"
   },
   {
@@ -6899,164 +8980,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b2759f366037.png"
-  },
-  {
-   "id": "wanted:392425",
-   "source": "wanted",
-   "title": "AI 개발자/연구원",
-   "company": "에듀템",
-   "url": "https://www.wanted.co.kr/wd/392425",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 마포구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/a237bcb37901.png"
-  },
-  {
-   "id": "wanted:392591",
-   "source": "wanted",
-   "title": "Foward Deployed Engineer (FDE)",
-   "company": "텔레픽스",
-   "url": "https://www.wanted.co.kr/wd/392591",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 영등포구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/a6fba5c348df.png"
-  },
-  {
-   "id": "wanted:392666",
-   "source": "wanted",
-   "title": "Forward Deployed Engineer",
-   "company": "뱅크샐러드",
-   "url": "https://www.wanted.co.kr/wd/392666",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 마포구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/20eee1625080.png"
-  },
-  {
-   "id": "wanted:392726",
-   "source": "wanted",
-   "title": "AI Infrastructure Engineer",
-   "company": "포티투닷(42dot)",
-   "url": "https://www.wanted.co.kr/wd/392726",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 성남시",
-   "region_key": "경기",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/513989e628ed.png"
-  },
-  {
-   "id": "wanted:392728",
-   "source": "wanted",
-   "title": "AI Agent Engineer (Autonomous Driving)",
-   "company": "포티투닷(42dot)",
-   "url": "https://www.wanted.co.kr/wd/392728",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 성남시",
-   "region_key": "경기",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/513989e628ed.png"
-  },
-  {
-   "id": "wanted:392765",
-   "source": "wanted",
-   "title": "AX Engineer / FDE",
-   "company": "인딥에이아이",
-   "url": "https://www.wanted.co.kr/wd/392765",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/6da5d655b4e3.png"
   },
   {
    "id": "wanted:392989",
@@ -7081,7 +9006,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a5508d691d32.png"
   },
   {
@@ -7107,7 +9032,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/df9aa7aa6a7d.png"
   },
   {
@@ -7133,7 +9058,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c4436f427fc0.png"
   },
   {
@@ -7159,7 +9084,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0556f1069b85.png"
   },
   {
@@ -7185,7 +9110,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0556f1069b85.png"
   },
   {
@@ -7211,7 +9136,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0556f1069b85.png"
   },
   {
@@ -7237,7 +9162,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b41beb6886fe.png"
   },
   {
@@ -7263,7 +9188,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": null
   },
   {
@@ -7289,7 +9214,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/0fb787f298ac.png"
   },
   {
@@ -7315,7 +9240,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/aad70ebe962f.png"
   },
   {
@@ -7341,7 +9266,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/11190039668b.png"
   },
   {
@@ -7367,7 +9292,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/994b5ec4d78e.png"
   },
   {
@@ -7393,7 +9318,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4190ef127995.png"
   },
   {
@@ -7419,7 +9344,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/69d4fedd8607.png"
   },
   {
@@ -7445,7 +9370,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c02a3b765ad5.png"
   },
   {
@@ -7471,7 +9396,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/032495c2eab2.png"
   },
   {
@@ -7497,7 +9422,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/73816cb891a4.png"
   },
   {
@@ -7523,7 +9448,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c3d3a59b4f5d.png"
   },
   {
@@ -7549,7 +9474,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/d9defc12e659.png"
   },
   {
@@ -7575,34 +9500,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c60eee9e9bcb.png"
-  },
-  {
-   "id": "wanted:394131",
-   "source": "wanted",
-   "title": "Product Engineer",
-   "company": "패스트파이브",
-   "url": "https://www.wanted.co.kr/wd/394131",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/adbc569e5728.png"
   },
   {
    "id": "wanted:394250",
@@ -7627,7 +9526,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/73816cb891a4.png"
   },
   {
@@ -7653,7 +9552,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4b45e2d70e2d.png"
   },
   {
@@ -7679,7 +9578,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ec951a44ddc7.png"
   },
   {
@@ -7705,7 +9604,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c60eee9e9bcb.png"
   },
   {
@@ -7731,7 +9630,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/6f44d058936e.png"
   },
   {
@@ -7757,7 +9656,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/6f44d058936e.png"
   },
   {
@@ -7784,7 +9683,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/d6f0fd4ca671.png"
   },
   {
@@ -7810,7 +9709,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e68ac34f8626.png"
   },
   {
@@ -7836,7 +9735,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a237bcb37901.png"
   },
   {
@@ -7862,7 +9761,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/658027d9d54a.png"
   },
   {
@@ -7888,7 +9787,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": null
   },
   {
@@ -7914,7 +9813,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/10baef6d0a1a.png"
   },
   {
@@ -7941,34 +9840,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7677e7d32129.png"
-  },
-  {
-   "id": "wanted:395015",
-   "source": "wanted",
-   "title": "Innovation Specialist (AI 솔루션 도입)",
-   "company": "콘센트릭스서비스코리아CRM",
-   "url": "https://www.wanted.co.kr/wd/395015",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 구로구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/d709e6093965.png"
   },
   {
    "id": "wanted:395043",
@@ -7993,7 +9866,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b69ea8cf0a95.png"
   },
   {
@@ -8019,7 +9892,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b69ea8cf0a95.png"
   },
   {
@@ -8045,7 +9918,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b69ea8cf0a95.png"
   },
   {
@@ -8071,34 +9944,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b69ea8cf0a95.png"
-  },
-  {
-   "id": "wanted:395082",
-   "source": "wanted",
-   "title": "[E2E Team] Data-Centric ML Engineer",
-   "company": "모티프드라이브",
-   "url": "https://www.wanted.co.kr/wd/395082",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/fb225d21daf7.png"
   },
   {
    "id": "wanted:395098",
@@ -8123,7 +9970,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c7ef02c73a85.png"
   },
   {
@@ -8149,7 +9996,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/109eb1e18274.png"
   },
   {
@@ -8175,7 +10022,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/10fb048b0a58.png"
   },
   {
@@ -8201,7 +10048,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/5fe07ce8890e.png"
   },
   {
@@ -8227,7 +10074,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/070e86809aa1.png"
   },
   {
@@ -8253,7 +10100,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/83c296ebbfd0.png"
   },
   {
@@ -8279,7 +10126,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c6210258cdbd.png"
   },
   {
@@ -8305,34 +10152,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e68ac34f8626.png"
-  },
-  {
-   "id": "wanted:395516",
-   "source": "wanted",
-   "title": "기업부설연구소 영상처리·수치계산·AI 소프트웨어 개발자",
-   "company": "온코소프트",
-   "url": "https://www.wanted.co.kr/wd/395516",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서대문구",
-   "region_key": "서울",
-   "deadline": "2027-02-25",
-   "deadline_text": null,
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/d76f3e6abeb5.png"
   },
   {
    "id": "wanted:395534",
@@ -8357,7 +10178,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/8a8a013af689.png"
   },
   {
@@ -8383,7 +10204,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/9d885fd3062b.png"
   },
   {
@@ -8409,7 +10230,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/2dc0cd8dbf92.png"
   },
   {
@@ -8435,7 +10256,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c98e9f1445fe.png"
   },
   {
@@ -8461,7 +10282,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/1d685530b16c.png"
   },
   {
@@ -8487,7 +10308,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/76a499f76fe4.png"
   },
   {
@@ -8513,7 +10334,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c98e9f1445fe.png"
   },
   {
@@ -8539,7 +10360,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": null
   },
   {
@@ -8565,7 +10386,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": null
   },
   {
@@ -8591,7 +10412,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4b3a7726d72e.png"
   },
   {
@@ -8617,7 +10438,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e7a42ffd600d.png"
   },
   {
@@ -8643,7 +10464,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e9e37137c321.png"
   },
   {
@@ -8669,7 +10490,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/271b1a6116b2.png"
   },
   {
@@ -8695,7 +10516,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/271b1a6116b2.png"
   },
   {
@@ -8721,7 +10542,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/74fa237638d9.png"
   },
   {
@@ -8747,7 +10568,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e38a54f633dc.png"
   },
   {
@@ -8773,7 +10594,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ec951a44ddc7.png"
   },
   {
@@ -8799,13 +10620,13 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/727ba70de612.png"
   },
   {
    "id": "wanted:396094",
    "source": "wanted",
-   "title": "AI & 언리얼엔진 기반 제조 AI 시뮬레이션 개발자 (Unreal Engine 5 · C++)",
+   "title": "AI & 플랜트 시뮬레이션 개발 엔지니어 (Plant Simulation · FlexSim · Isaac Sim)",
    "company": "비전스페이스",
    "url": "https://www.wanted.co.kr/wd/396094",
    "cats": [
@@ -8825,7 +10646,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/727ba70de612.png"
   },
   {
@@ -8851,7 +10672,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/727ba70de612.png"
   },
   {
@@ -8877,7 +10698,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/28d9ca02bfdc.png"
   },
   {
@@ -8903,7 +10724,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/91cfb68f7087.png"
   },
   {
@@ -8929,7 +10750,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/73816cb891a4.png"
   },
   {
@@ -8955,7 +10776,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/3b171044a01b.png"
   },
   {
@@ -8981,7 +10802,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/57e72bbcc5d7.png"
   },
   {
@@ -9007,14 +10828,14 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c76b963030c2.png"
   },
   {
    "id": "wanted:396348",
    "source": "wanted",
    "title": "AI VISION 개발자",
-   "company": "스튜디오얌얌",
+   "company": "웨이온",
    "url": "https://www.wanted.co.kr/wd/396348",
    "cats": [
     "ai"
@@ -9033,8 +10854,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/49343e8cf27c.png"
+   "stale": false,
+   "logo": "logos/1202973c6c3c.png"
   },
   {
    "id": "wanted:396554",
@@ -9059,7 +10880,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/09f19c6a90dd.png"
   },
   {
@@ -9085,7 +10906,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": null
   },
   {
@@ -9111,7 +10932,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": null
   },
   {
@@ -9137,7 +10958,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/f6bef503b51e.png"
   },
   {
@@ -9163,7 +10984,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/785d74d0b249.png"
   },
   {
@@ -9189,7 +11010,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e8326d6045ad.png"
   },
   {
@@ -9215,7 +11036,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/455f4eb66c5c.png"
   },
   {
@@ -9241,7 +11062,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/26fb3aad86a6.png"
   },
   {
@@ -9267,34 +11088,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/8c969ae87caf.png"
-  },
-  {
-   "id": "wanted:396769",
-   "source": "wanted",
-   "title": "[AI CX사업부문] AI 엔지니어링팀 파트 리더",
-   "company": "플래티어",
-   "url": "https://www.wanted.co.kr/wd/396769",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 송파구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/baa0893e4f33.png"
   },
   {
    "id": "wanted:396792",
@@ -9319,7 +11114,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/77a9711cc2c9.png"
   },
   {
@@ -9345,7 +11140,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/2fdf09112b48.png"
   },
   {
@@ -9371,7 +11166,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/f6bef503b51e.png"
   },
   {
@@ -9397,7 +11192,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/c4a4b9e27cff.png"
   },
   {
@@ -9423,7 +11218,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/785d74d0b249.png"
   },
   {
@@ -9449,7 +11244,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/785d74d0b249.png"
   },
   {
@@ -9475,7 +11270,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/785d74d0b249.png"
   },
   {
@@ -9501,7 +11296,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/371b72d2053e.png"
   },
   {
@@ -9527,34 +11322,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": null
-  },
-  {
-   "id": "wanted:397009",
-   "source": "wanted",
-   "title": "Forward Deployed Engineer(FDE)",
-   "company": "그래파이",
-   "url": "https://www.wanted.co.kr/wd/397009",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/8154c146d484.png"
   },
   {
    "id": "wanted:397013",
@@ -9579,7 +11348,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4b4420cb48d3.png"
   },
   {
@@ -9605,7 +11374,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b2e307184809.png"
   },
   {
@@ -9631,7 +11400,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/eb46511b5523.png"
   },
   {
@@ -9657,34 +11426,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/1531b5e55b39.png"
-  },
-  {
-   "id": "wanted:397147",
-   "source": "wanted",
-   "title": "AI 백엔드 엔지니어",
-   "company": "피클플러스",
-   "url": "https://www.wanted.co.kr/wd/397147",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/a967251c629c.png"
   },
   {
    "id": "wanted:397168",
@@ -9709,60 +11452,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/58ac0f0859b8.png"
-  },
-  {
-   "id": "wanted:397220",
-   "source": "wanted",
-   "title": "LLM Engineer",
-   "company": "워프스페이스",
-   "url": "https://www.wanted.co.kr/wd/397220",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/a31b9ae46bda.png"
-  },
-  {
-   "id": "wanted:397225",
-   "source": "wanted",
-   "title": "사내 AI 빌더",
-   "company": "유디임팩트",
-   "url": "https://www.wanted.co.kr/wd/397225",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 종로구",
-   "region_key": "서울",
-   "deadline": "2027-01-31",
-   "deadline_text": null,
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/844be9076455.png"
   },
   {
    "id": "wanted:397325",
@@ -9787,7 +11478,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/77e868e9a346.png"
   },
   {
@@ -9813,7 +11504,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ffa6804e8b41.png"
   },
   {
@@ -9839,7 +11530,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e27ce1291582.png"
   },
   {
@@ -9865,7 +11556,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/740ade4aa36f.png"
   },
   {
@@ -9891,7 +11582,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e27ce1291582.png"
   },
   {
@@ -9917,7 +11608,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/72eab037d0d2.png"
   },
   {
@@ -9943,7 +11634,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/f9f5fefb6ffd.png"
   },
   {
@@ -9969,7 +11660,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/d76e839c0165.png"
   },
   {
@@ -9995,7 +11686,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/f6bef503b51e.png"
   },
   {
@@ -10021,7 +11712,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e873bf73adbd.png"
   },
   {
@@ -10047,7 +11738,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/cc1a2f26d55b.png"
   },
   {
@@ -10073,7 +11764,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/8154c146d484.png"
   },
   {
@@ -10099,7 +11790,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/073955714bbf.png"
   },
   {
@@ -10125,7 +11816,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e3afff30fb20.png"
   },
   {
@@ -10151,7 +11842,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7f7ef1ad206c.png"
   },
   {
@@ -10177,7 +11868,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/39ccc378e8b7.png"
   },
   {
@@ -10203,7 +11894,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/073955714bbf.png"
   },
   {
@@ -10229,7 +11920,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/892fe428258a.png"
   },
   {
@@ -10255,7 +11946,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/480a6306d304.png"
   },
   {
@@ -10281,7 +11972,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ba0dcf0385bb.png"
   },
   {
@@ -10307,7 +11998,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/3a46bfc3a6cf.png"
   },
   {
@@ -10333,7 +12024,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/39ccc378e8b7.png"
   },
   {
@@ -10360,7 +12051,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/77e27d0bd689.png"
   },
   {
@@ -10386,7 +12077,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ffa6804e8b41.png"
   },
   {
@@ -10412,7 +12103,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ffa6804e8b41.png"
   },
   {
@@ -10438,7 +12129,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7b89330c4f80.png"
   },
   {
@@ -10464,7 +12155,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/2ded3ba88197.png"
   },
   {
@@ -10490,7 +12181,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7b89330c4f80.png"
   },
   {
@@ -10516,7 +12207,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b6f841b78628.png"
   },
   {
@@ -10542,13 +12233,13 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/11190039668b.png"
   },
   {
    "id": "wanted:398206",
    "source": "wanted",
-   "title": "[쇼포트] Product Engineer (Security & Infra)",
+   "title": "[키링] Product Engineer (Security & Infra)",
    "company": "레브잇",
    "url": "https://www.wanted.co.kr/wd/398206",
    "cats": [
@@ -10568,7 +12259,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/d9defc12e659.png"
   },
   {
@@ -10594,17 +12285,16 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ab0180be85e7.png"
   },
   {
    "id": "wanted:398223",
    "source": "wanted",
-   "title": "Power Platform (앱개발 RPA BI AI Agent) 엔지니어",
+   "title": "Power Platform (앱개발, BI) 엔지니어",
    "company": "나인닷츠컨설팅",
    "url": "https://www.wanted.co.kr/wd/398223",
    "cats": [
-    "ai",
     "mobile"
    ],
    "level": "senior",
@@ -10621,7 +12311,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e873bf73adbd.png"
   },
   {
@@ -10647,7 +12337,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4188bbacdf22.png"
   },
   {
@@ -10673,39 +12363,13 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e68ac34f8626.png"
-  },
-  {
-   "id": "wanted:398339",
-   "source": "wanted",
-   "title": "AI 라이브 캐릭터 빌더",
-   "company": "언엑스",
-   "url": "https://www.wanted.co.kr/wd/398339",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 송파구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/a6b6a960c1bb.png"
   },
   {
    "id": "wanted:398340",
    "source": "wanted",
-   "title": "AI 빌더(AI Builder)",
+   "title": "AI 엔지니어 (LLM·에이전트)",
    "company": "언엑스",
    "url": "https://www.wanted.co.kr/wd/398340",
    "cats": [
@@ -10725,34 +12389,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a6b6a960c1bb.png"
-  },
-  {
-   "id": "wanted:398435",
-   "source": "wanted",
-   "title": "Staff Flutter Engineer (Coupang Eats)",
-   "company": "쿠팡",
-   "url": "https://www.wanted.co.kr/wd/398435",
-   "cats": [
-    "mobile"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/73816cb891a4.png"
   },
   {
    "id": "wanted:398437",
@@ -10777,7 +12415,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/395f4718c27d.png"
   },
   {
@@ -10803,7 +12441,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/395f4718c27d.png"
   },
   {
@@ -10829,7 +12467,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7ba0b8ec8d1a.png"
   },
   {
@@ -10855,7 +12493,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/72eab037d0d2.png"
   },
   {
@@ -10881,7 +12519,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/ad127c7c9881.png"
   },
   {
@@ -10907,91 +12545,13 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b02208dafc13.png"
-  },
-  {
-   "id": "wanted:398576",
-   "source": "wanted",
-   "title": "Physical AI 연구원 - Robot Hand",
-   "company": "씨메스로보틱스",
-   "url": "https://www.wanted.co.kr/wd/398576",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/eeae799cef13.png"
-  },
-  {
-   "id": "wanted:398577",
-   "source": "wanted",
-   "title": "Physical AI 연구원 - 3D Vision",
-   "company": "씨메스로보틱스",
-   "url": "https://www.wanted.co.kr/wd/398577",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/eeae799cef13.png"
-  },
-  {
-   "id": "wanted:398584",
-   "source": "wanted",
-   "title": "사업운영팀 AI/AX 개발자 2년 이상",
-   "company": "원정대",
-   "url": "https://www.wanted.co.kr/wd/398584",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 금천구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/095029cc4a70.png"
   },
   {
    "id": "wanted:398595",
    "source": "wanted",
-   "title": "LLM 인프라 및 서빙 엔지니어",
+   "title": "LLM 인프라 및 서빙 엔지니어(시니어급)",
    "company": "비바이노베이션",
    "url": "https://www.wanted.co.kr/wd/398595",
    "cats": [
@@ -11011,7 +12571,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/b2e307184809.png"
   },
   {
@@ -11037,7 +12597,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/d1d406660548.png"
   },
   {
@@ -11063,7 +12623,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/1a8a9aad308f.png"
   },
   {
@@ -11089,7 +12649,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -11115,7 +12675,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -11141,7 +12701,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/727ba70de612.png"
   },
   {
@@ -11167,7 +12727,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4d88c7f4a5d6.png"
   },
   {
@@ -11193,7 +12753,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4d88c7f4a5d6.png"
   },
   {
@@ -11219,7 +12779,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/4d88c7f4a5d6.png"
   },
   {
@@ -11245,21 +12805,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50387103"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50387103"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50387103"
-    }
-   ],
+   "stale": false,
    "logo": "logos/90d49dcf96c5.png"
   },
   {
@@ -11285,7 +12831,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e07832587961.png"
   },
   {
@@ -11311,7 +12857,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e07832587961.png"
   },
   {
@@ -11337,7 +12883,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e07832587961.png"
   },
   {
@@ -11363,7 +12909,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/5b5c6a7af97f.png"
   },
   {
@@ -11389,7 +12935,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/27560bbb20b3.png"
   },
   {
@@ -11415,7 +12961,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/fdd3a7dd549f.png"
   },
   {
@@ -11441,7 +12987,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/fea4f87964ca.png"
   },
   {
@@ -11467,7 +13013,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/9dcc70261195.png"
   },
   {
@@ -11493,7 +13039,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/8e669721ac53.png"
   },
   {
@@ -11519,7 +13065,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/d5de7ac2cfcc.png"
   },
   {
@@ -11545,7 +13091,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a64d4d7e5d15.png"
   },
   {
@@ -11571,7 +13117,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/132a83c14ed4.png"
   },
   {
@@ -11597,7 +13143,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/e7ca07f75fcb.png"
   },
   {
@@ -11624,7 +13170,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/6f3691f52916.png"
   },
   {
@@ -11650,7 +13196,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/7a7486bd6755.png"
   },
   {
@@ -11676,7 +13222,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/cbbd7012cec4.png"
   },
   {
@@ -11702,7 +13248,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/8f41dca99f75.png"
   },
   {
@@ -11728,7 +13274,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/37b147e09390.png"
   },
   {
@@ -11754,7 +13300,7 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/a64d4d7e5d15.png"
   },
   {
@@ -11780,34 +13326,8 @@
    "group": null,
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-04",
-   "stale": true,
+   "stale": false,
    "logo": "logos/76cff6efff68.png"
-  },
-  {
-   "id": "wanted:399505",
-   "source": "wanted",
-   "title": "AI Agent 개발자",
-   "company": "랭코드",
-   "url": "https://www.wanted.co.kr/wd/399505",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": "2027-01-20",
-   "deadline_text": null,
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04",
-   "stale": true,
-   "logo": "logos/d7567d9e8cb3.png"
   },
   {
    "id": "jobkorea:50148857",
@@ -12396,7 +13916,7 @@
    "posted": "2026-11-11",
    "public": false,
    "bigco": false,
-   "sector": "SE(시스템엔지니어), 기술지원, 유지보수, QA/테스터, SI개발",
+   "sector": "SE(시스템엔지니어), 기술지원, 유지보수, QA/테스터, 백엔드/서버개발",
    "employment_type": "정규직",
    "salary": null,
    "group": null,
