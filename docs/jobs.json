@@ -1,53 +1,1380 @@
 {
- "updated_at": "2026-12-26T13:38+09:00",
- "today": "2026-12-26",
+ "updated_at": "2026-12-27T13:22+09:00",
+ "today": "2026-12-27",
  "sources": {
   "wanted": {
    "label": "원티드",
-   "count": 319,
-   "ok": false,
-   "error": "0건",
-   "last_ok": "2026-12-20T12:41+09:00"
+   "count": 323,
+   "ok": true,
+   "error": null,
+   "note": null,
+   "last_ok": "2026-12-27T13:22+09:00"
   },
   "saramin": {
    "label": "사람인",
    "count": 120,
-   "ok": true,
-   "error": null,
-   "note": null,
+   "ok": false,
+   "error": "0건",
    "last_ok": "2026-12-26T13:38+09:00"
   },
   "jobkorea": {
    "label": "잡코리아",
-   "count": 69,
-   "ok": true,
-   "error": null,
-   "note": null,
+   "count": 48,
+   "ok": false,
+   "error": "0건",
    "last_ok": "2026-12-26T13:38+09:00"
   },
   "jasoseol": {
    "label": "자소설닷컴",
-   "count": 33,
+   "count": 32,
    "ok": true,
    "error": null,
    "note": null,
-   "last_ok": "2026-12-26T13:38+09:00"
+   "last_ok": "2026-12-27T13:22+09:00"
   }
  },
  "stats": {
-  "total": 516,
-  "new_today": 15,
-  "bigco": 83,
+  "total": 517,
+  "new_today": 51,
+  "bigco": 85,
   "public": 43,
   "cats": {
    "ios": 31,
-   "product": 87,
-   "ai": 342,
-   "mobile": 40,
-   "dev": 39
+   "product": 84,
+   "ai": 352,
+   "mobile": 36,
+   "dev": 38
   }
  },
  "jobs": [
+  {
+   "id": "wanted:397719",
+   "source": "wanted",
+   "title": "ETL 및 BI & AI 개발자",
+   "company": "오브젠",
+   "url": "https://www.wanted.co.kr/wd/397719",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": "2027-01-29",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/3f63181179bf.png"
+  },
+  {
+   "id": "wanted:398616",
+   "source": "wanted",
+   "title": "[인턴] AI 프로덕트 컨설턴트 / PM (Forward Deployed Engineer)",
+   "company": "씨그로",
+   "url": "https://www.wanted.co.kr/wd/398616",
+   "cats": [
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 관악구",
+   "region_key": "서울",
+   "deadline": "2027-01-08",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/d1d406660548.png"
+  },
+  {
+   "id": "wanted:399451",
+   "source": "wanted",
+   "title": "AI Data Platform Engineer",
+   "company": "에너닷",
+   "url": "https://www.wanted.co.kr/wd/399451",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2027-01-31",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/8f41dca99f75.png"
+  },
+  {
+   "id": "wanted:399998",
+   "source": "wanted",
+   "title": "[AI Native] [포카드랍] 재고·판매 Business Operations",
+   "company": "수집",
+   "url": "https://www.wanted.co.kr/wd/399998",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/bbba30dfa359.png"
+  },
+  {
+   "id": "wanted:400287",
+   "source": "wanted",
+   "title": "[인턴] AI Engineer",
+   "company": "빅시프트",
+   "url": "https://www.wanted.co.kr/wd/400287",
+   "cats": [
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 송파구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/e9e37137c321.png"
+  },
+  {
+   "id": "wanted:402611",
+   "source": "wanted",
+   "title": "AI FDE(포워드 디플로이드 엔지니어)",
+   "company": "잇솔루션",
+   "url": "https://www.wanted.co.kr/wd/402611",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/5eb92134b399.png"
+  },
+  {
+   "id": "wanted:402615",
+   "source": "wanted",
+   "title": "AI 에이전트 엔지니어 (계약직 6개월)",
+   "company": "잇솔루션",
+   "url": "https://www.wanted.co.kr/wd/402615",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/5eb92134b399.png"
+  },
+  {
+   "id": "wanted:402620",
+   "source": "wanted",
+   "title": "이미지 생성 AI 엔지니어 (계약직 6개월)",
+   "company": "잇솔루션",
+   "url": "https://www.wanted.co.kr/wd/402620",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/5eb92134b399.png"
+  },
+  {
+   "id": "wanted:403144",
+   "source": "wanted",
+   "title": "AI 에이전트 엔지니어",
+   "company": "잇솔루션",
+   "url": "https://www.wanted.co.kr/wd/403144",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/5eb92134b399.png"
+  },
+  {
+   "id": "wanted:403145",
+   "source": "wanted",
+   "title": "이미지 생성 AI 엔지니어",
+   "company": "잇솔루션",
+   "url": "https://www.wanted.co.kr/wd/403145",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/5eb92134b399.png"
+  },
+  {
+   "id": "wanted:403302",
+   "source": "wanted",
+   "title": "AI 네이티브 개발자 (신입~3년 이하)",
+   "company": "문토",
+   "url": "https://www.wanted.co.kr/wd/403302",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2026-12-28",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/a9dd5e04ffdf.png"
+  },
+  {
+   "id": "wanted:404000",
+   "source": "wanted",
+   "title": "ML 리서치 엔지니어 (ML Research Engineer)",
+   "company": "메이아이",
+   "url": "https://www.wanted.co.kr/wd/404000",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/23e64eb0caaa.png"
+  },
+  {
+   "id": "wanted:404088",
+   "source": "wanted",
+   "title": "AI 소프트웨어 해외사업개발 매니저(신입)",
+   "company": "뉴로클",
+   "url": "https://www.wanted.co.kr/wd/404088",
+   "cats": [
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 강동구",
+   "region_key": "서울",
+   "deadline": "2027-01-07",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/c81a48d87e3f.png"
+  },
+  {
+   "id": "wanted:404107",
+   "source": "wanted",
+   "title": "AI 콜봇 Product Developer (Asterisk / Voice AI)",
+   "company": "로봇컴",
+   "url": "https://www.wanted.co.kr/wd/404107",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 광진구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "wanted:404259",
+   "source": "wanted",
+   "title": "AI 교육 플랫폼 시니어 백엔드 클라우드 엔지니어",
+   "company": "니우스엔",
+   "url": "https://www.wanted.co.kr/wd/404259",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": "2027-02-28",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/39ccc378e8b7.png"
+  },
+  {
+   "id": "wanted:404273",
+   "source": "wanted",
+   "title": "AI 플랫폼 풀스택 개발자",
+   "company": "메이드코프",
+   "url": "https://www.wanted.co.kr/wd/404273",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 성동구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/b044220a7e7a.png"
+  },
+  {
+   "id": "wanted:404284",
+   "source": "wanted",
+   "title": "ChatCODIT AI 에이전트 개발자 (5년 이상)",
+   "company": "코딧(CODITCorp.)",
+   "url": "https://www.wanted.co.kr/wd/404284",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/ee2ccff715b0.png"
+  },
+  {
+   "id": "wanted:404287",
+   "source": "wanted",
+   "title": "AI Research Engineer - Enterprise Agents",
+   "company": "업스테이지",
+   "url": "https://www.wanted.co.kr/wd/404287",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/01d3437c4ba5.png"
+  },
+  {
+   "id": "wanted:404294",
+   "source": "wanted",
+   "title": "[AI Native] 글로벌 K-pop 커머스 구매·소싱 및 수요 예측",
+   "company": "수집",
+   "url": "https://www.wanted.co.kr/wd/404294",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/bbba30dfa359.png"
+  },
+  {
+   "id": "wanted:404345",
+   "source": "wanted",
+   "title": "AI 전환(AX) 전략·설계 전문가 (Echo FDE)",
+   "company": "소프트스퀘어드",
+   "url": "https://www.wanted.co.kr/wd/404345",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/483683e9228f.png"
+  },
+  {
+   "id": "wanted:404361",
+   "source": "wanted",
+   "title": "AI 플랫폼 엔지니어",
+   "company": "롯데카드",
+   "url": "https://www.wanted.co.kr/wd/404361",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/2e757f8fd10f.png"
+  },
+  {
+   "id": "wanted:404364",
+   "source": "wanted",
+   "title": "AI 기반 테스트 자동화 및 사내 AX 개발 엔지니어",
+   "company": "소만사",
+   "url": "https://www.wanted.co.kr/wd/404364",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 성남시",
+   "region_key": "경기",
+   "deadline": "2026-12-31",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/be420965bd97.png"
+  },
+  {
+   "id": "wanted:404404",
+   "source": "wanted",
+   "title": "[신차연구소 카랩] AI 활용 풀스택 개발자",
+   "company": "준컴퍼니",
+   "url": "https://www.wanted.co.kr/wd/404404",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "인천 부평구",
+   "region_key": "인천",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/3935a80fb10c.png"
+  },
+  {
+   "id": "wanted:404448",
+   "source": "wanted",
+   "title": "Product Engineer (AI Builder)",
+   "company": "인핸스(Enhans)",
+   "url": "https://www.wanted.co.kr/wd/404448",
+   "cats": [
+    "product",
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/1235c3eb2628.png"
+  },
+  {
+   "id": "wanted:404450",
+   "source": "wanted",
+   "title": "Forward Deployed Engineer (Deployment Strategist)",
+   "company": "인핸스(Enhans)",
+   "url": "https://www.wanted.co.kr/wd/404450",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/1235c3eb2628.png"
+  },
+  {
+   "id": "wanted:404451",
+   "source": "wanted",
+   "title": "Forward Deployed Engineer (Backend・Data Engineer)",
+   "company": "인핸스(Enhans)",
+   "url": "https://www.wanted.co.kr/wd/404451",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/1235c3eb2628.png"
+  },
+  {
+   "id": "wanted:404478",
+   "source": "wanted",
+   "title": "Product Engineer (AgentOS)",
+   "company": "인핸스(Enhans)",
+   "url": "https://www.wanted.co.kr/wd/404478",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/1235c3eb2628.png"
+  },
+  {
+   "id": "wanted:404515",
+   "source": "wanted",
+   "title": "Staff Product Engineer, AI Security (Starfort)",
+   "company": "에임인텔리전스",
+   "url": "https://www.wanted.co.kr/wd/404515",
+   "cats": [
+    "product",
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/ec951a44ddc7.png"
+  },
+  {
+   "id": "wanted:404550",
+   "source": "wanted",
+   "title": "프로덕트 엔지니어",
+   "company": "펄스디",
+   "url": "https://www.wanted.co.kr/wd/404550",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 관악구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/eeb83e16bd9e.png"
+  },
+  {
+   "id": "wanted:404553",
+   "source": "wanted",
+   "title": "[토스인슈어런스] Data Analytics Engineer",
+   "company": "비바리퍼블리카(토스)",
+   "url": "https://www.wanted.co.kr/wd/404553",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 구로구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": true,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/157a237abd10.png"
+  },
+  {
+   "id": "wanted:404566",
+   "source": "wanted",
+   "title": "[전문연구요원 - 석사이상] AI Research Engineer",
+   "company": "라온데이터",
+   "url": "https://www.wanted.co.kr/wd/404566",
+   "cats": [
+    "ai"
+   ],
+   "level": "junior",
+   "region": "서울 중구",
+   "region_key": "서울",
+   "deadline": "2027-02-28",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/b49aa71e37c4.png"
+  },
+  {
+   "id": "wanted:404580",
+   "source": "wanted",
+   "title": "AI 사업개발(BD) 및 제안",
+   "company": "나이스지니데이타",
+   "url": "https://www.wanted.co.kr/wd/404580",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": "2026-12-28",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/19c8f6862024.png"
+  },
+  {
+   "id": "wanted:404611",
+   "source": "wanted",
+   "title": "AI 보안점검 엔지니어",
+   "company": "빗썸",
+   "url": "https://www.wanted.co.kr/wd/404611",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/8f53605a66ed.png"
+  },
+  {
+   "id": "wanted:404623",
+   "source": "wanted",
+   "title": "ML Engineer (Serving)",
+   "company": "라포랩스",
+   "url": "https://www.wanted.co.kr/wd/404623",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/e7ca07f75fcb.png"
+  },
+  {
+   "id": "wanted:404628",
+   "source": "wanted",
+   "title": "[AX TF] AI 서비스 및 업무 자동화 개발자 (3년 이상)",
+   "company": "가제트코리아",
+   "url": "https://www.wanted.co.kr/wd/404628",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강서구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/d059ee9255fd.png"
+  },
+  {
+   "id": "wanted:404635",
+   "source": "wanted",
+   "title": "Senior AI/ML Engineer (Computer Vision & Edge AI)",
+   "company": "피치에이아이",
+   "url": "https://www.wanted.co.kr/wd/404635",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/c3c26f4295e9.png"
+  },
+  {
+   "id": "wanted:404662",
+   "source": "wanted",
+   "title": "AI 기반 ERP 플랫폼 풀스택 개발자 (초기 핵심 멤버)",
+   "company": "유브라더스",
+   "url": "https://www.wanted.co.kr/wd/404662",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 용산구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/3f6db70dee97.png"
+  },
+  {
+   "id": "wanted:404691",
+   "source": "wanted",
+   "title": "[포토이즘] 시니어 iOS 개발자",
+   "company": "서북",
+   "url": "https://www.wanted.co.kr/wd/404691",
+   "cats": [
+    "ios"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/53bad57384a2.png"
+  },
+  {
+   "id": "wanted:404719",
+   "source": "wanted",
+   "title": "LLM Engineer / MLOps Engineer",
+   "company": "모다이브",
+   "url": "https://www.wanted.co.kr/wd/404719",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 중구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "wanted:404748",
+   "source": "wanted",
+   "title": "Computer Vision AI Engineer(Perception)",
+   "company": "파인더스에이아이",
+   "url": "https://www.wanted.co.kr/wd/404748",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/a6f6abea376e.png"
+  },
+  {
+   "id": "wanted:404755",
+   "source": "wanted",
+   "title": "의료 AI 영상 분석 플랫폼 풀스택 개발자",
+   "company": "코넥티브",
+   "url": "https://www.wanted.co.kr/wd/404755",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/dc7f599c441d.png"
+  },
+  {
+   "id": "wanted:404784",
+   "source": "wanted",
+   "title": "백엔드 개발자 (산업안전 AI 서비스)",
+   "company": "태흥",
+   "url": "https://www.wanted.co.kr/wd/404784",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "경기 안양시",
+   "region_key": "경기",
+   "deadline": "2027-02-01",
+   "deadline_text": null,
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/44ea3d9d4e8a.png"
+  },
+  {
+   "id": "wanted:404812",
+   "source": "wanted",
+   "title": "Forward Deployed Engineer (PM급)",
+   "company": "커넥셔너리",
+   "url": "https://www.wanted.co.kr/wd/404812",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "wanted:404816",
+   "source": "wanted",
+   "title": "AI 엔지니어 – 에이전틱 시스템(Agentic Systems)",
+   "company": "인테그럴알앤디",
+   "url": "https://www.wanted.co.kr/wd/404816",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 영등포구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": null
+  },
+  {
+   "id": "wanted:404882",
+   "source": "wanted",
+   "title": "AI Researcher",
+   "company": "알세미",
+   "url": "https://www.wanted.co.kr/wd/404882",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/994b5ec4d78e.png"
+  },
+  {
+   "id": "wanted:404929",
+   "source": "wanted",
+   "title": "AI Engineer",
+   "company": "더블유젯(WZ)",
+   "url": "https://www.wanted.co.kr/wd/404929",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/79f2bc4695d0.png"
+  },
+  {
+   "id": "wanted:404947",
+   "source": "wanted",
+   "title": "Product Engineer(Backend) (7년 이상 ~ 10년 이상)",
+   "company": "스위트스팟(SweetSpot)",
+   "url": "https://www.wanted.co.kr/wd/404947",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 성동구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/4c11a64539da.png"
+  },
+  {
+   "id": "wanted:404962",
+   "source": "wanted",
+   "title": "AI/ML Ops Engineer",
+   "company": "넥스트증권",
+   "url": "https://www.wanted.co.kr/wd/404962",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/a4ce8a840bcb.png"
+  },
+  {
+   "id": "wanted:404991",
+   "source": "wanted",
+   "title": "Product Engineer (Backend)",
+   "company": "브이투브이",
+   "url": "https://www.wanted.co.kr/wd/404991",
+   "cats": [
+    "product"
+   ],
+   "level": "senior",
+   "region": "서울 서초구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/9dcc70261195.png"
+  },
+  {
+   "id": "wanted:405036",
+   "source": "wanted",
+   "title": "Research Engineer, Machine Learning (Foundation Model)",
+   "company": "리소리우스",
+   "url": "https://www.wanted.co.kr/wd/405036",
+   "cats": [
+    "ai"
+   ],
+   "level": "any",
+   "region": "서울 종로구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/8f5da5f2ecc1.png"
+  },
+  {
+   "id": "wanted:405062",
+   "source": "wanted",
+   "title": "AI/AX 엔지니어",
+   "company": "아렌시아",
+   "url": "https://www.wanted.co.kr/wd/405062",
+   "cats": [
+    "ai"
+   ],
+   "level": "senior",
+   "region": "서울 강남구",
+   "region_key": "서울",
+   "deadline": null,
+   "deadline_text": "상시",
+   "posted": "2026-12-27",
+   "public": false,
+   "bigco": false,
+   "sector": null,
+   "employment_type": null,
+   "salary": null,
+   "group": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "stale": false,
+   "logo": "logos/53b308e207ee.png"
+  },
   {
    "id": "saramin:55933828",
    "source": "saramin",
@@ -70,8 +1397,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -96,8 +1423,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -122,8 +1449,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -148,8 +1475,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -174,8 +1501,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/553faa4d180f.png"
   },
   {
@@ -200,8 +1527,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/8cf6b29ad634.png"
   },
   {
@@ -226,8 +1553,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/8cf6b29ad634.png"
   },
   {
@@ -252,8 +1579,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/ca50493c1d47.png"
   },
   {
@@ -278,8 +1605,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -310,8 +1637,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -342,8 +1669,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -368,8 +1695,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -394,8 +1721,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -421,8 +1748,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/952aa1164866.png"
   },
   {
@@ -447,8 +1774,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -473,8 +1800,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -499,8 +1826,8 @@
    "salary": "면접 후 협의",
    "group": "해양수산부그룹",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -525,8 +1852,8 @@
    "salary": "면접 후 협의",
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -551,8 +1878,8 @@
    "salary": "면접 후 협의",
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -577,8 +1904,8 @@
    "salary": "면접 후 협의",
    "group": "에이피알그룹",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -603,8 +1930,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -635,8 +1962,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -661,8 +1988,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -688,8 +2015,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -714,7 +2041,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/b908b20c021e.png"
   },
@@ -740,7 +2067,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/b908b20c021e.png"
   },
@@ -766,8 +2093,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/dcc5fc4e3e8d.png"
   },
   {
@@ -792,8 +2119,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/b38ce818cb06.png"
   },
   {
@@ -818,8 +2145,8 @@
    "salary": "연봉 3,600~4,000만원",
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/644639c51979.png"
   },
   {
@@ -844,8 +2171,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/8043fb400e08.png"
   },
   {
@@ -870,8 +2197,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -896,8 +2223,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/0e3bf4d4168f.png"
   },
   {
@@ -922,8 +2249,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/f175b1815974.png"
   },
   {
@@ -948,8 +2275,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/f175b1815974.png"
   },
   {
@@ -974,8 +2301,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/0d0a68c4227a.png"
   },
   {
@@ -1000,8 +2327,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -1032,8 +2359,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1058,8 +2385,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/5246bade7418.png"
   },
   {
@@ -1084,8 +2411,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/5246bade7418.png"
   },
   {
@@ -1110,8 +2437,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1136,8 +2463,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/76cff6efff68.png"
   },
   {
@@ -1162,8 +2489,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/d4d729562313.png"
   },
   {
@@ -1188,8 +2515,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1214,8 +2541,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/d4d729562313.png"
   },
   {
@@ -1240,8 +2567,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/d4d729562313.png"
   },
   {
@@ -1266,8 +2593,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -1298,8 +2625,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/0bc1a679fa5e.png"
   },
   {
@@ -1325,8 +2652,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1351,8 +2678,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/0bc1a679fa5e.png"
   },
   {
@@ -1377,8 +2704,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -1409,8 +2736,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1435,8 +2762,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1461,8 +2788,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1487,8 +2814,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1513,8 +2840,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1539,8 +2866,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -1571,8 +2898,8 @@
    "salary": "면접 후 협의",
    "group": "토스그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/fea8ceb5e92a.png"
   },
   {
@@ -1597,8 +2924,8 @@
    "salary": "면접 후 협의",
    "group": "토스그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/fea8ceb5e92a.png"
   },
   {
@@ -1623,8 +2950,8 @@
    "salary": "면접 후 협의",
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1649,8 +2976,8 @@
    "salary": "면접 후 협의",
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1675,8 +3002,8 @@
    "salary": "면접 후 협의",
    "group": "에스디바이오센서그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1701,8 +3028,8 @@
    "salary": "면접 후 협의",
    "group": "에스디바이오센서그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1727,8 +3054,8 @@
    "salary": "면접 후 협의",
    "group": "토스그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/fea8ceb5e92a.png"
   },
   {
@@ -1753,8 +3080,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/fea8ceb5e92a.png"
   },
   {
@@ -1779,8 +3106,8 @@
    "salary": "면접 후 협의",
    "group": "토스그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/fea8ceb5e92a.png"
   },
   {
@@ -1805,8 +3132,8 @@
    "salary": "면접 후 협의",
    "group": "토스그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/fea8ceb5e92a.png"
   },
   {
@@ -1831,8 +3158,8 @@
    "salary": "면접 후 협의",
    "group": "토스그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/fea8ceb5e92a.png"
   },
   {
@@ -1857,8 +3184,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1883,7 +3210,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/50f3a7e0cfad.png"
   },
@@ -1909,7 +3236,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/50f3a7e0cfad.png"
   },
@@ -1935,8 +3262,8 @@
    "salary": "연봉 7,000~7,200만원",
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -1961,8 +3288,8 @@
    "salary": "연봉 4,500~9,000만원",
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/b121227c683d.png"
   },
   {
@@ -1987,8 +3314,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/e7f414476c07.png"
   },
   {
@@ -2013,8 +3340,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/f6ef14ccf99e.png"
   },
   {
@@ -2039,8 +3366,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/f6ef14ccf99e.png"
   },
   {
@@ -2065,8 +3392,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2091,8 +3418,8 @@
    "salary": "면접 후 협의",
    "group": "토스그룹",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/fea8ceb5e92a.png"
   },
   {
@@ -2117,8 +3444,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2143,7 +3470,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/d247f0ed7219.png"
   },
@@ -2169,7 +3496,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/6c9383efcf95.png"
   },
@@ -2195,8 +3522,8 @@
    "salary": "월급 3,000~8,000만원",
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/2a5d0447be89.png"
   },
   {
@@ -2221,8 +3548,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/e1fa463bab38.png"
   },
   {
@@ -2247,8 +3574,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/5f1c730f7937.png"
   },
   {
@@ -2273,8 +3600,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/53bad57384a2.png"
   },
   {
@@ -2299,8 +3626,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/5c387d4bc00c.png"
   },
   {
@@ -2325,8 +3652,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2351,8 +3678,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/01d3437c4ba5.png"
   },
   {
@@ -2377,8 +3704,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/01d3437c4ba5.png"
   },
   {
@@ -2403,7 +3730,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/dbc8257f033a.png"
   },
@@ -2429,8 +3756,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2455,8 +3782,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/5f1c730f7937.png"
   },
   {
@@ -2481,8 +3808,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -2513,8 +3840,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2539,8 +3866,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -2571,8 +3898,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2597,8 +3924,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2623,8 +3950,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -2655,9 +3982,13 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
+    {
+     "source": "jasoseol",
+     "url": "https://jasoseol.com/recruit/107770"
+    },
     {
      "source": "jasoseol",
      "url": "https://jasoseol.com/recruit/107770"
@@ -2687,8 +4018,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/4b45e2d70e2d.png"
   },
   {
@@ -2713,8 +4044,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2739,8 +4070,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -2765,7 +4096,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/77d56d531a2a.png"
   },
@@ -2791,8 +4122,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/b88d7633ea39.png"
   },
   {
@@ -2817,8 +4148,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/622c22a06f33.png"
   },
   {
@@ -2843,35 +4174,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4af9863785eb.png"
-  },
-  {
-   "id": "wanted:396982",
-   "source": "wanted",
-   "title": "FDE(Forward Deployed Engineer)",
-   "company": "비비티에이아이코리아",
-   "url": "https://www.wanted.co.kr/wd/396982",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 마포구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/9c2ce8e7b121.png"
   },
   {
    "id": "wanted:398206",
@@ -2895,8 +4200,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d9defc12e659.png"
   },
   {
@@ -2922,8 +4227,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1531b5e55b39.png"
   },
   {
@@ -2948,8 +4253,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f035e4246c2b.png"
   },
   {
@@ -2974,8 +4279,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8e5f475b2539.png"
   },
   {
@@ -3000,8 +4305,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8e5f475b2539.png"
   },
   {
@@ -3026,8 +4331,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a2714c68165e.png"
   },
   {
@@ -3052,8 +4357,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e3160254b7e7.png"
   },
   {
@@ -3078,8 +4383,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1f84a1682a03.png"
   },
   {
@@ -3104,8 +4409,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f780854000c9.png"
   },
   {
@@ -3130,8 +4435,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b873c9434ad0.png"
   },
   {
@@ -3156,8 +4461,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/33576bb3ebd7.png"
   },
   {
@@ -3182,35 +4487,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c2181151f156.png"
-  },
-  {
-   "id": "wanted:402299",
-   "source": "wanted",
-   "title": "ML Engineer",
-   "company": "베스펙스",
-   "url": "https://www.wanted.co.kr/wd/402299",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/abc5749021d2.png"
   },
   {
    "id": "wanted:402316",
@@ -3234,14 +4513,14 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
    "id": "wanted:402352",
    "source": "wanted",
-   "title": "ML Infra ​Engineer",
+   "title": "ML Platform(Infra) ​Engineer",
    "company": "에너자이(ENERZAi)",
    "url": "https://www.wanted.co.kr/wd/402352",
    "cats": [
@@ -3260,8 +4539,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8183ad7ec161.png"
   },
   {
@@ -3286,8 +4565,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d4d729562313.png"
   },
   {
@@ -3312,8 +4591,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ebf310ef6a97.png"
   },
   {
@@ -3338,35 +4617,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f6bef503b51e.png"
-  },
-  {
-   "id": "wanted:402487",
-   "source": "wanted",
-   "title": "시니어 React Native 개발자 (매장 솔루션 앱)",
-   "company": "비버웍스",
-   "url": "https://www.wanted.co.kr/wd/402487",
-   "cats": [
-    "mobile"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": "2027-01-02",
-   "deadline_text": null,
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/77a9711cc2c9.png"
   },
   {
    "id": "wanted:402491",
@@ -3390,8 +4643,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8660f8a63203.png"
   },
   {
@@ -3417,8 +4670,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8660f8a63203.png"
   },
   {
@@ -3443,8 +4696,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/cd796326aea7.png"
   },
   {
@@ -3469,8 +4722,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/27bd0dd64027.png"
   },
   {
@@ -3495,8 +4748,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/5a8ecf885107.png"
   },
   {
@@ -3522,8 +4775,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/45991d38159e.png"
   },
   {
@@ -3548,8 +4801,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/45991d38159e.png"
   },
   {
@@ -3574,8 +4827,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/109eb1e18274.png"
   },
   {
@@ -3600,8 +4853,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f6bef503b51e.png"
   },
   {
@@ -3626,8 +4879,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ea66516370b4.png"
   },
   {
@@ -3653,8 +4906,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/3eae0cde5400.png"
   },
   {
@@ -3679,8 +4932,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8183ad7ec161.png"
   },
   {
@@ -3705,8 +4958,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c76b963030c2.png"
   },
   {
@@ -3731,8 +4984,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ea66516370b4.png"
   },
   {
@@ -3757,8 +5010,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/109eb1e18274.png"
   },
   {
@@ -3783,8 +5036,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/109eb1e18274.png"
   },
   {
@@ -3809,8 +5062,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/109eb1e18274.png"
   },
   {
@@ -3835,8 +5088,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ea66516370b4.png"
   },
   {
@@ -3861,8 +5114,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1a51e9bacb21.png"
   },
   {
@@ -3887,8 +5140,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f780854000c9.png"
   },
   {
@@ -3913,8 +5166,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f780854000c9.png"
   },
   {
@@ -3939,8 +5192,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/eda377c04a58.png"
   },
   {
@@ -3965,8 +5218,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/be7fa42e5ab8.png"
   },
   {
@@ -3991,8 +5244,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/3c20ecc6401b.png"
   },
   {
@@ -4017,8 +5270,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/41334e1c10f0.png"
   },
   {
@@ -4043,8 +5296,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/513989e628ed.png"
   },
   {
@@ -4069,35 +5322,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ebd239c8d3ec.png"
-  },
-  {
-   "id": "wanted:402991",
-   "source": "wanted",
-   "title": "Internal Product Engineer",
-   "company": "모두싸인",
-   "url": "https://www.wanted.co.kr/wd/402991",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/f42c2f80ae06.png"
   },
   {
    "id": "wanted:403007",
@@ -4121,8 +5348,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1ad726fa4a9d.png"
   },
   {
@@ -4147,8 +5374,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/5fe07ce8890e.png"
   },
   {
@@ -4173,8 +5400,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f34548b2ac00.png"
   },
   {
@@ -4199,8 +5426,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1f84a1682a03.png"
   },
   {
@@ -4225,8 +5452,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": null
   },
   {
@@ -4251,8 +5478,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0fb787f298ac.png"
   },
   {
@@ -4277,8 +5504,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e8326d6045ad.png"
   },
   {
@@ -4303,8 +5530,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0f9c1e0ec57f.png"
   },
   {
@@ -4329,8 +5556,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0f9c1e0ec57f.png"
   },
   {
@@ -4355,8 +5582,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/74f1e839e545.png"
   },
   {
@@ -4381,87 +5608,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/032495c2eab2.png"
-  },
-  {
-   "id": "wanted:403172",
-   "source": "wanted",
-   "title": "AI Engineer(Field Engineer)",
-   "company": "에이엠스퀘어",
-   "url": "https://www.wanted.co.kr/wd/403172",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경북 포항시",
-   "region_key": "경북",
-   "deadline": "2027-01-10",
-   "deadline_text": null,
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/f017af007ff1.png"
-  },
-  {
-   "id": "wanted:403194",
-   "source": "wanted",
-   "title": "Forward Deployed Engineer (Backend・Data Engineer)",
-   "company": "인핸스(Enhans)",
-   "url": "https://www.wanted.co.kr/wd/403194",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/1235c3eb2628.png"
-  },
-  {
-   "id": "wanted:403197",
-   "source": "wanted",
-   "title": "Forward Deployed Engineer (Deployment Strategist)",
-   "company": "인핸스(Enhans)",
-   "url": "https://www.wanted.co.kr/wd/403197",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/1235c3eb2628.png"
   },
   {
    "id": "wanted:403224",
@@ -4485,139 +5634,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c05d33a4fc6b.png"
-  },
-  {
-   "id": "wanted:403237",
-   "source": "wanted",
-   "title": "AI Agent Engineer (LLM 기반 연구 Harness 개발)",
-   "company": "리소리우스",
-   "url": "https://www.wanted.co.kr/wd/403237",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 종로구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/8f5da5f2ecc1.png"
-  },
-  {
-   "id": "wanted:403239",
-   "source": "wanted",
-   "title": "LLM Research Engineer (Post-training)",
-   "company": "리소리우스",
-   "url": "https://www.wanted.co.kr/wd/403239",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 종로구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/8f5da5f2ecc1.png"
-  },
-  {
-   "id": "wanted:403241",
-   "source": "wanted",
-   "title": "AI Research Engineer (World Model)",
-   "company": "리소리우스",
-   "url": "https://www.wanted.co.kr/wd/403241",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 종로구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/8f5da5f2ecc1.png"
-  },
-  {
-   "id": "wanted:403242",
-   "source": "wanted",
-   "title": "AI Evaluation Engineer",
-   "company": "리소리우스",
-   "url": "https://www.wanted.co.kr/wd/403242",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 종로구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/8f5da5f2ecc1.png"
-  },
-  {
-   "id": "wanted:403243",
-   "source": "wanted",
-   "title": "AI Agent Engineer (LLM 기반 Multi-agent 개발)",
-   "company": "리소리우스",
-   "url": "https://www.wanted.co.kr/wd/403243",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 종로구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/8f5da5f2ecc1.png"
   },
   {
    "id": "wanted:403270",
@@ -4641,8 +5660,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": null
   },
   {
@@ -4667,8 +5686,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/62f022c52010.png"
   },
   {
@@ -4693,8 +5712,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/daeb03b7ad0b.png"
   },
   {
@@ -4719,8 +5738,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/9d885fd3062b.png"
   },
   {
@@ -4745,8 +5764,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d7abd42c806c.png"
   },
   {
@@ -4771,8 +5790,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/eda377c04a58.png"
   },
   {
@@ -4797,8 +5816,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/95113be1412e.png"
   },
   {
@@ -4823,8 +5842,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/3fc4a96ba244.png"
   },
   {
@@ -4849,8 +5868,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/9952c04d6b8f.png"
   },
   {
@@ -4875,8 +5894,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/9d885fd3062b.png"
   },
   {
@@ -4901,8 +5920,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": null
   },
   {
@@ -4927,8 +5946,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": null
   },
   {
@@ -4953,8 +5972,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/dff64548e602.png"
   },
   {
@@ -4979,8 +5998,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/89563bda0708.png"
   },
   {
@@ -5005,14 +6024,14 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/20609fd1a12a.png"
   },
   {
    "id": "wanted:403576",
    "source": "wanted",
-   "title": "Backend Engineer (Data & AI Pipeline)",
+   "title": "Backend Engineer - Applied AI",
    "company": "디써클",
    "url": "https://www.wanted.co.kr/wd/403576",
    "cats": [
@@ -5031,8 +6050,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c76b963030c2.png"
   },
   {
@@ -5057,8 +6076,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/deb062e1809e.png"
   },
   {
@@ -5083,8 +6102,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/5b5c6a7af97f.png"
   },
   {
@@ -5109,36 +6128,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/bac15873a394.png"
-  },
-  {
-   "id": "wanted:403641",
-   "source": "wanted",
-   "title": "Product Engineer (AI Builder)",
-   "company": "인핸스(Enhans)",
-   "url": "https://www.wanted.co.kr/wd/403641",
-   "cats": [
-    "product",
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/1235c3eb2628.png"
   },
   {
    "id": "wanted:403642",
@@ -5162,8 +6154,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0f6ee499bd64.png"
   },
   {
@@ -5188,8 +6180,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8b3a6222e79b.png"
   },
   {
@@ -5214,8 +6206,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": null
   },
   {
@@ -5240,34 +6232,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/1f84a1682a03.png"
-  },
-  {
-   "id": "wanted:403760",
-   "source": "wanted",
-   "title": "[AI 통역 서비스] QA 엔지니어",
-   "company": "스콘에이아이(SconAI)",
-   "url": "https://www.wanted.co.kr/wd/403760",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 영등포구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1f84a1682a03.png"
   },
   {
@@ -5292,8 +6258,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4ee290ef8e3c.png"
   },
   {
@@ -5318,8 +6284,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4ee290ef8e3c.png"
   },
   {
@@ -5344,8 +6310,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8ab23d63d0df.png"
   },
   {
@@ -5370,8 +6336,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8c4bf75e3606.png"
   },
   {
@@ -5396,8 +6362,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4b7a18184013.png"
   },
   {
@@ -5422,8 +6388,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d94f4a17dcfc.png"
   },
   {
@@ -5448,8 +6414,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8a8a013af689.png"
   },
   {
@@ -5474,8 +6440,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/eda377c04a58.png"
   },
   {
@@ -5500,8 +6466,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -5526,8 +6492,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -5552,8 +6518,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/bac15873a394.png"
   },
   {
@@ -5578,8 +6544,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/bac15873a394.png"
   },
   {
@@ -5604,8 +6570,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a47efcc70dc3.png"
   },
   {
@@ -5630,8 +6596,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c571eb3caf7b.png"
   },
   {
@@ -5656,8 +6622,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/67ed1feeb410.png"
   },
   {
@@ -5683,8 +6649,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/dbd2e11c8947.png"
   },
   {
@@ -5709,8 +6675,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d7e5aef7bb80.png"
   },
   {
@@ -5735,35 +6701,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/075da1acd0f4.png"
-  },
-  {
-   "id": "wanted:404174",
-   "source": "wanted",
-   "title": "AI엔지니어 BE (3년 이상)",
-   "company": "비큐에이아이",
-   "url": "https://www.wanted.co.kr/wd/404174",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 중구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/6f2e7d6308f7.png"
   },
   {
    "id": "wanted:404191",
@@ -5787,8 +6727,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0bc1a679fa5e.png"
   },
   {
@@ -5813,8 +6753,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/fea4f87964ca.png"
   },
   {
@@ -5839,8 +6779,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c4436f427fc0.png"
   },
   {
@@ -5865,8 +6805,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/638f21f979ad.png"
   },
   {
@@ -5891,8 +6831,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/638f21f979ad.png"
   },
   {
@@ -5917,8 +6857,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/638f21f979ad.png"
   },
   {
@@ -5943,8 +6883,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/638f21f979ad.png"
   },
   {
@@ -5969,8 +6909,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/638f21f979ad.png"
   },
   {
@@ -5995,8 +6935,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6022,8 +6962,8 @@
    "salary": "연봉 3,000~3,150만원",
    "group": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6048,8 +6988,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6074,8 +7014,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6100,8 +7040,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6126,8 +7066,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6152,8 +7092,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6178,8 +7118,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/5c387d4bc00c.png"
   },
   {
@@ -6204,9 +7144,15 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
-   "logo": "logos/95113be1412e.png"
+   "last_seen": "2026-12-27",
+   "stale": true,
+   "logo": "logos/95113be1412e.png",
+   "also": [
+    {
+     "source": "wanted",
+     "url": "https://www.wanted.co.kr/wd/404021"
+    }
+   ]
   },
   {
    "id": "jasoseol:107655-436275",
@@ -6230,7 +7176,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/281f7b42bbf0.png"
   },
@@ -6256,8 +7202,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/05a12483418c.png"
   },
   {
@@ -6283,8 +7229,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/afc5b2bd66e8.png"
   },
   {
@@ -6309,8 +7255,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/1678c1a09004.png"
   },
   {
@@ -6335,8 +7281,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/d7166cb35a55.png"
   },
   {
@@ -6361,8 +7307,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/cef7829452dd.png"
   },
   {
@@ -6387,8 +7333,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6413,8 +7359,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6440,8 +7386,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6466,8 +7412,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/d7166cb35a55.png"
   },
   {
@@ -6492,8 +7438,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6518,8 +7464,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6544,7 +7490,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/6a970eb74a17.png"
   },
@@ -6570,7 +7516,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/6a970eb74a17.png"
   },
@@ -6596,8 +7542,8 @@
    "salary": "연봉 5,500~6,500만원",
    "group": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/5b5c6a7af97f.png"
   },
   {
@@ -6622,8 +7568,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/2c3691a5f1c3.png"
   },
   {
@@ -6648,8 +7594,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6674,8 +7620,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6700,8 +7646,8 @@
    "salary": "연봉 5,000~10,000만원",
    "group": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/7e81c5ecfb98.png"
   },
   {
@@ -6726,8 +7672,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/62f022c52010.png"
   },
   {
@@ -6753,8 +7699,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/28f755140dfe.png"
   },
   {
@@ -6779,8 +7725,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6805,7 +7751,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/c3fd1330adae.png"
   },
@@ -6831,8 +7777,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6857,34 +7803,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539439"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539439"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539439"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539439"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539439"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539439"
-    }
-   ],
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ff23369f5782.png"
   },
   {
@@ -6909,8 +7829,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6935,8 +7855,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6961,8 +7881,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -6987,8 +7907,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -7019,8 +7939,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7045,8 +7965,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7071,8 +7991,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7097,8 +8017,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7123,8 +8043,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7149,7 +8069,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/5544ef5057cd.png"
   },
@@ -7175,7 +8095,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/30bb2f5603cf.png"
   },
@@ -7201,8 +8121,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7227,8 +8147,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7253,8 +8173,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7279,8 +8199,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/9d7de0305791.png"
   },
   {
@@ -7305,8 +8225,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/9d7de0305791.png"
   },
   {
@@ -7331,8 +8251,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7357,7 +8277,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/3f44265f7acd.png"
   },
@@ -7383,7 +8303,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/3f44265f7acd.png"
   },
@@ -7409,8 +8329,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -7441,8 +8361,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7467,8 +8387,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -7499,34 +8419,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511463"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511463"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511463"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511463"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511463"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511463"
-    }
-   ],
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/37b147e09390.png"
   },
   {
@@ -7551,8 +8445,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/37b147e09390.png"
   },
   {
@@ -7577,8 +8471,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7603,7 +8497,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/cbb0ea8794cc.png"
   },
@@ -7630,61 +8524,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-26",
-   "stale": false,
-   "logo": "logos/3eae0cde5400.png"
-  },
-  {
-   "id": "wanted:402399",
-   "source": "wanted",
-   "title": "Forward Deployed Engineer (FDE)",
-   "company": "제오노스",
-   "url": "https://www.wanted.co.kr/wd/402399",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 동작구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-12-20",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": true,
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506637"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506637"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506637"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506637"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506637"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506637"
-    }
-   ],
-   "logo": "logos/c9651775e351.png"
+   "logo": "logos/3eae0cde5400.png"
   },
   {
    "id": "saramin:55784424",
@@ -7708,8 +8550,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -7734,8 +8576,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -7766,8 +8608,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -7798,9 +8640,15 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": false,
-   "logo": "logos/8e5f475b2539.png"
+   "last_seen": "2026-12-27",
+   "stale": true,
+   "logo": "logos/8e5f475b2539.png",
+   "also": [
+    {
+     "source": "wanted",
+     "url": "https://www.wanted.co.kr/wd/401151"
+    }
+   ]
   },
   {
    "id": "jobkorea:50482428",
@@ -7825,8 +8673,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/8660f8a63203.png"
   },
   {
@@ -7851,8 +8699,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/b746ce25b01d.png"
   },
   {
@@ -7877,8 +8725,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/371b72d2053e.png"
   },
   {
@@ -7903,8 +8751,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/032265115f76.png"
   },
   {
@@ -7929,8 +8777,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d687db61067e.png"
   },
   {
@@ -7955,8 +8803,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ebf310ef6a97.png"
   },
   {
@@ -7981,8 +8829,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/7eef20100b15.png"
   },
   {
@@ -8007,8 +8855,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/9d885fd3062b.png"
   },
   {
@@ -8033,8 +8881,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ba0dcf0385bb.png"
   },
   {
@@ -8059,8 +8907,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/095029cc4a70.png"
   },
   {
@@ -8085,8 +8933,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/411f40e81038.png"
   },
   {
@@ -8111,8 +8959,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/3f9108dfa3dd.png"
   },
   {
@@ -8127,7 +8975,7 @@
    "level": "senior",
    "region": "서울 종로구",
    "region_key": "서울",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-04",
    "deadline_text": null,
    "posted": "2026-12-04",
    "public": false,
@@ -8137,8 +8985,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/cc1db784785a.png"
   },
   {
@@ -8163,8 +9011,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/821e79b59410.png"
   },
   {
@@ -8189,8 +9037,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/daeb03b7ad0b.png"
   },
   {
@@ -8215,8 +9063,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d5de7ac2cfcc.png"
   },
   {
@@ -8241,8 +9089,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b41beb6886fe.png"
   },
   {
@@ -8267,8 +9115,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a00bdca08b4e.png"
   },
   {
@@ -8293,8 +9141,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/fb225d21daf7.png"
   },
   {
@@ -8319,8 +9167,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/eeae799cef13.png"
   },
   {
@@ -8345,8 +9193,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/eeae799cef13.png"
   },
   {
@@ -8371,8 +9219,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/eeae799cef13.png"
   },
   {
@@ -8397,8 +9245,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/032495c2eab2.png"
   },
   {
@@ -8423,8 +9271,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/5ed1a82c92d8.png"
   },
   {
@@ -8449,8 +9297,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d76f3e6abeb5.png"
   },
   {
@@ -8475,8 +9323,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1c67bcbcf9ce.png"
   },
   {
@@ -8501,8 +9349,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c72f5720cf1a.png"
   },
   {
@@ -8527,8 +9375,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f780854000c9.png"
   },
   {
@@ -8553,8 +9401,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8d54d1de91c6.png"
   },
   {
@@ -8579,8 +9427,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/5d6f8a00c9ef.png"
   },
   {
@@ -8605,8 +9453,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d1c4bf92dce3.png"
   },
   {
@@ -8631,8 +9479,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1ad726fa4a9d.png"
   },
   {
@@ -8657,8 +9505,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "also": [
     {
      "source": "wanted",
@@ -8689,8 +9537,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/668a0942fca8.png"
   },
   {
@@ -8715,8 +9563,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/668a0942fca8.png"
   },
   {
@@ -8741,8 +9589,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/2cb87eacf784.png"
   },
   {
@@ -8767,8 +9615,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/fdd3a7dd549f.png"
   },
   {
@@ -8793,8 +9641,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b52c68cb4ab7.png"
   },
   {
@@ -8819,8 +9667,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f6bef503b51e.png"
   },
   {
@@ -8845,8 +9693,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/bac28f1f0934.png"
   },
   {
@@ -8871,8 +9719,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b746ce25b01d.png"
   },
   {
@@ -8897,8 +9745,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/73816cb891a4.png"
   },
   {
@@ -8923,8 +9771,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/37b147e09390.png"
   },
   {
@@ -8950,8 +9798,8 @@
    "salary": "연봉 4,800~5,000만원",
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -8976,8 +9824,8 @@
    "salary": "연봉 ~3,200만원",
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -9002,8 +9850,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/b746ce25b01d.png"
   },
   {
@@ -9028,8 +9876,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -9060,8 +9908,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/e882ca1ed6d7.png"
   },
   {
@@ -9086,7 +9934,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/d6ef271fd9a8.png"
   },
@@ -9112,7 +9960,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/c3fd1330adae.png"
   },
@@ -9138,139 +9986,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/c3fd1330adae.png"
-  },
-  {
-   "id": "wanted:365513",
-   "source": "wanted",
-   "title": "[인턴] Problem Solver (Marketing Focused)",
-   "company": "모두닥",
-   "url": "https://www.wanted.co.kr/wd/365513",
-   "cats": [
-    "product"
-   ],
-   "level": "junior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/570171d6a5c0.png"
-  },
-  {
-   "id": "wanted:365516",
-   "source": "wanted",
-   "title": "[인턴] Problem Solver (Engineering Focused)",
-   "company": "모두닥",
-   "url": "https://www.wanted.co.kr/wd/365516",
-   "cats": [
-    "product"
-   ],
-   "level": "junior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/570171d6a5c0.png"
-  },
-  {
-   "id": "wanted:395409",
-   "source": "wanted",
-   "title": "[제품개발본부] Mobile App 개발자",
-   "company": "휴로틱스",
-   "url": "https://www.wanted.co.kr/wd/395409",
-   "cats": [
-    "mobile"
-   ],
-   "level": "senior",
-   "region": "서울 용산구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/74f1e839e545.png"
-  },
-  {
-   "id": "wanted:400055",
-   "source": "wanted",
-   "title": "Product Engineer (3년 이상)",
-   "company": "포토위젯",
-   "url": "https://www.wanted.co.kr/wd/400055",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": "2027-01-09",
-   "deadline_text": null,
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/7a22fb1d67f7.png"
-  },
-  {
-   "id": "wanted:400056",
-   "source": "wanted",
-   "title": "[인턴] Product Engineer(연계형)",
-   "company": "포토위젯",
-   "url": "https://www.wanted.co.kr/wd/400056",
-   "cats": [
-    "product"
-   ],
-   "level": "junior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": "2027-01-09",
-   "deadline_text": null,
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/7a22fb1d67f7.png"
   },
   {
    "id": "wanted:400096",
@@ -9294,8 +10012,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/57e72bbcc5d7.png"
   },
   {
@@ -9320,8 +10038,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b873c9434ad0.png"
   },
   {
@@ -9347,8 +10065,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e38b37e59cd8.png"
   },
   {
@@ -9373,8 +10091,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/910c586675b4.png"
   },
   {
@@ -9399,8 +10117,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
@@ -9425,8 +10143,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
@@ -9451,8 +10169,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
@@ -9477,8 +10195,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/01d3437c4ba5.png"
   },
   {
@@ -9503,35 +10221,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c58cea4c983e.png"
-  },
-  {
-   "id": "wanted:400490",
-   "source": "wanted",
-   "title": "프로덕트 코어 리드 엔지니어",
-   "company": "모두닥",
-   "url": "https://www.wanted.co.kr/wd/400490",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "posted": "2026-11-29",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/570171d6a5c0.png"
   },
   {
    "id": "wanted:400526",
@@ -9555,8 +10247,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4b45e2d70e2d.png"
   },
   {
@@ -9581,8 +10273,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a1e50b92139a.png"
   },
   {
@@ -9607,8 +10299,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "also": [
     {
      "source": "wanted",
@@ -9639,35 +10331,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/d9defc12e659.png"
-  },
-  {
-   "id": "saramin:55690819",
-   "source": "saramin",
-   "title": "iOS Developer [산업기능요원]",
-   "company": "(주)페이타랩",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690819",
-   "cats": [
-    "ios"
-   ],
-   "level": "junior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-26",
-   "deadline_text": null,
-   "posted": "2026-11-27",
-   "public": false,
-   "bigco": false,
-   "sector": "앱개발, iOS, Swift, TypeScript, SI·시스템통합",
-   "employment_type": "정규직",
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
-   "logo": null
+   "logo": "logos/d9defc12e659.png"
   },
   {
    "id": "saramin:55675387",
@@ -9691,8 +10357,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -9717,7 +10383,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/605eec3c51a9.png"
   },
@@ -9743,7 +10409,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/605eec3c51a9.png"
   },
@@ -9769,7 +10435,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/605eec3c51a9.png"
   },
@@ -9795,7 +10461,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/605eec3c51a9.png"
   },
@@ -9821,8 +10487,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/c4436f427fc0.png"
   },
   {
@@ -9847,8 +10513,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0bc1a679fa5e.png"
   },
   {
@@ -9873,8 +10539,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0bc1a679fa5e.png"
   },
   {
@@ -9899,8 +10565,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4bd2ed61b659.png"
   },
   {
@@ -9925,8 +10591,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0bc1a679fa5e.png"
   },
   {
@@ -9952,8 +10618,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/38b4c24714c2.png"
   },
   {
@@ -9978,8 +10644,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/9a36348f6db9.png"
   },
   {
@@ -10004,8 +10670,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d3feaadfb2c8.png"
   },
   {
@@ -10030,8 +10696,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/83c52795d446.png"
   },
   {
@@ -10056,8 +10722,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/0060ec6e77e9.png"
   },
   {
@@ -10082,8 +10748,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/7eb78b45fc84.png"
   },
   {
@@ -10108,8 +10774,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e3afff30fb20.png"
   },
   {
@@ -10134,8 +10800,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/622c22a06f33.png"
   },
   {
@@ -10160,8 +10826,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e0d7b45b7253.png"
   },
   {
@@ -10186,8 +10852,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/9b4a15df1046.png"
   },
   {
@@ -10212,8 +10878,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/10baef6d0a1a.png"
   },
   {
@@ -10238,8 +10904,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/27560bbb20b3.png"
   },
   {
@@ -10265,8 +10931,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -10297,8 +10963,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": "logos/d1d406660548.png"
   },
   {
@@ -10323,8 +10989,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -10349,8 +11015,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/24bb4beeec79.png"
   },
   {
@@ -10375,8 +11041,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/6129d85a4030.png"
   },
   {
@@ -10401,8 +11067,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/9669665998c2.png"
   },
   {
@@ -10428,8 +11094,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/722e15af40e4.png"
   },
   {
@@ -10454,8 +11120,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -10480,8 +11146,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/bd99e51e4b04.png"
   },
   {
@@ -10506,8 +11172,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/622c22a06f33.png"
   },
   {
@@ -10532,8 +11198,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e3943277a593.png"
   },
   {
@@ -10558,8 +11224,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a64d4d7e5d15.png"
   },
   {
@@ -10584,8 +11250,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f7911ff1aed8.png"
   },
   {
@@ -10610,8 +11276,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f7911ff1aed8.png"
   },
   {
@@ -10636,8 +11302,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -10662,8 +11328,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/2a48211b99e7.png"
   },
   {
@@ -10688,8 +11354,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f01485870b0b.png"
   },
   {
@@ -10715,8 +11381,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a64d4d7e5d15.png"
   },
   {
@@ -10741,8 +11407,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/622c22a06f33.png"
   },
   {
@@ -10767,8 +11433,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/411f40e81038.png"
   },
   {
@@ -10793,8 +11459,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/bf4a3c0ccdcb.png"
   },
   {
@@ -10819,8 +11485,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/7afbf64ac991.png"
   },
   {
@@ -10845,8 +11511,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/252234434274.png"
   },
   {
@@ -10871,8 +11537,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -10897,8 +11563,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/73816cb891a4.png"
   },
   {
@@ -10923,8 +11589,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/6c33ca95d0ba.png"
   },
   {
@@ -10949,8 +11615,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a0fb143e615b.png"
   },
   {
@@ -10975,8 +11641,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a0fb143e615b.png"
   },
   {
@@ -11001,8 +11667,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/49ffebb97c29.png"
   },
   {
@@ -11027,8 +11693,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ba0dcf0385bb.png"
   },
   {
@@ -11053,8 +11719,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4b45e2d70e2d.png"
   },
   {
@@ -11079,8 +11745,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b2759f366037.png"
   },
   {
@@ -11105,8 +11771,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a5508d691d32.png"
   },
   {
@@ -11131,8 +11797,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c4436f427fc0.png"
   },
   {
@@ -11157,8 +11823,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b41beb6886fe.png"
   },
   {
@@ -11183,8 +11849,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c02a3b765ad5.png"
   },
   {
@@ -11209,8 +11875,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/032495c2eab2.png"
   },
   {
@@ -11235,8 +11901,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/c3d3a59b4f5d.png"
   },
   {
@@ -11261,8 +11927,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d9defc12e659.png"
   },
   {
@@ -11287,8 +11953,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e68ac34f8626.png"
   },
   {
@@ -11313,8 +11979,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/5fe07ce8890e.png"
   },
   {
@@ -11339,8 +12005,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e68ac34f8626.png"
   },
   {
@@ -11365,8 +12031,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/271b1a6116b2.png"
   },
   {
@@ -11391,8 +12057,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/271b1a6116b2.png"
   },
   {
@@ -11417,8 +12083,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e38a54f633dc.png"
   },
   {
@@ -11443,8 +12109,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/727ba70de612.png"
   },
   {
@@ -11469,8 +12135,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/28d9ca02bfdc.png"
   },
   {
@@ -11495,191 +12161,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/91cfb68f7087.png"
-  },
-  {
-   "id": "wanted:396290",
-   "source": "wanted",
-   "title": "[글로벌 AI 캐릭터챗] Backend Engineer",
-   "company": "큐피스트(글램)",
-   "url": "https://www.wanted.co.kr/wd/396290",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/57e72bbcc5d7.png"
-  },
-  {
-   "id": "wanted:396300",
-   "source": "wanted",
-   "title": "AI Engineer",
-   "company": "디써클",
-   "url": "https://www.wanted.co.kr/wd/396300",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/c76b963030c2.png"
-  },
-  {
-   "id": "wanted:396348",
-   "source": "wanted",
-   "title": "AI VISION 개발자",
-   "company": "웨이온",
-   "url": "https://www.wanted.co.kr/wd/396348",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 금천구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/1202973c6c3c.png"
-  },
-  {
-   "id": "wanted:396554",
-   "source": "wanted",
-   "title": "QA 엔지니어 (AI-Driven Verification)",
-   "company": "다키클라우드코리아",
-   "url": "https://www.wanted.co.kr/wd/396554",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2026-12-31",
-   "deadline_text": null,
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/09f19c6a90dd.png"
-  },
-  {
-   "id": "wanted:396562",
-   "source": "wanted",
-   "title": "[IT] 보안 AI 연구원(신입)",
-   "company": "필상",
-   "url": "https://www.wanted.co.kr/wd/396562",
-   "cats": [
-    "ai"
-   ],
-   "level": "junior",
-   "region": "대전 유성구",
-   "region_key": "대전",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": null
-  },
-  {
-   "id": "wanted:396565",
-   "source": "wanted",
-   "title": "[IT] 보안 AI 연구원",
-   "company": "필상",
-   "url": "https://www.wanted.co.kr/wd/396565",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "대전 유성구",
-   "region_key": "대전",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": null
-  },
-  {
-   "id": "wanted:396627",
-   "source": "wanted",
-   "title": "AI Agent FDE(Forward Deployed Engineer)",
-   "company": "크라우드웍스",
-   "url": "https://www.wanted.co.kr/wd/396627",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/785d74d0b249.png"
   },
   {
    "id": "wanted:396699",
@@ -11703,35 +12187,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e8326d6045ad.png"
-  },
-  {
-   "id": "wanted:396703",
-   "source": "wanted",
-   "title": "AI 로그분석 개발자",
-   "company": "에스더블유엠",
-   "url": "https://www.wanted.co.kr/wd/396703",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "경기 안양시",
-   "region_key": "경기",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/455f4eb66c5c.png"
   },
   {
    "id": "wanted:396720",
@@ -11755,191 +12213,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/26fb3aad86a6.png"
-  },
-  {
-   "id": "wanted:396792",
-   "source": "wanted",
-   "title": "시니어 React Native 개발자",
-   "company": "비버웍스",
-   "url": "https://www.wanted.co.kr/wd/396792",
-   "cats": [
-    "mobile"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": "2027-02-05",
-   "deadline_text": null,
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/77a9711cc2c9.png"
-  },
-  {
-   "id": "wanted:396814",
-   "source": "wanted",
-   "title": "Forward Deployed Engineer - ML",
-   "company": "마키나락스",
-   "url": "https://www.wanted.co.kr/wd/396814",
-   "cats": [
-    "ai"
-   ],
-   "level": "any",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/2fdf09112b48.png"
-  },
-  {
-   "id": "wanted:396871",
-   "source": "wanted",
-   "title": "Document AI Engineer (Backend)",
-   "company": "크라우드웍스",
-   "url": "https://www.wanted.co.kr/wd/396871",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/785d74d0b249.png"
-  },
-  {
-   "id": "wanted:396873",
-   "source": "wanted",
-   "title": "Document AI Engineer (CORE)",
-   "company": "크라우드웍스",
-   "url": "https://www.wanted.co.kr/wd/396873",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/785d74d0b249.png"
-  },
-  {
-   "id": "wanted:396874",
-   "source": "wanted",
-   "title": "Machine Learning Engineer",
-   "company": "크라우드웍스",
-   "url": "https://www.wanted.co.kr/wd/396874",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/785d74d0b249.png"
-  },
-  {
-   "id": "wanted:396905",
-   "source": "wanted",
-   "title": "Vision AI 분석 엔진 코어 개발",
-   "company": "씨이랩",
-   "url": "https://www.wanted.co.kr/wd/396905",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/371b72d2053e.png"
-  },
-  {
-   "id": "wanted:396959",
-   "source": "wanted",
-   "title": "AI 머신비전 H/W 엔지니어 (5년 이상)",
-   "company": "러닝비전",
-   "url": "https://www.wanted.co.kr/wd/396959",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "대구 수성구",
-   "region_key": "대구",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": null
   },
   {
    "id": "wanted:397081",
@@ -11963,35 +12239,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b2e307184809.png"
-  },
-  {
-   "id": "wanted:397132",
-   "source": "wanted",
-   "title": "AI DevOps Engineer",
-   "company": "오피지지(OP.GG)",
-   "url": "https://www.wanted.co.kr/wd/397132",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/eb46511b5523.png"
   },
   {
    "id": "wanted:397146",
@@ -12016,139 +12266,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1531b5e55b39.png"
-  },
-  {
-   "id": "wanted:397168",
-   "source": "wanted",
-   "title": "[AI사업] AI 데이터 엔지니어 (병역특례 전문연구요원)",
-   "company": "누리미디어(DBpia)",
-   "url": "https://www.wanted.co.kr/wd/397168",
-   "cats": [
-    "ai"
-   ],
-   "level": "junior",
-   "region": "서울 마포구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/58ac0f0859b8.png"
-  },
-  {
-   "id": "wanted:397325",
-   "source": "wanted",
-   "title": "Product Engineer (Frontend)",
-   "company": "스탯",
-   "url": "https://www.wanted.co.kr/wd/397325",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": "2027-01-08",
-   "deadline_text": null,
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/77e868e9a346.png"
-  },
-  {
-   "id": "wanted:397357",
-   "source": "wanted",
-   "title": "Senior, Machine Learning Research Scientist (Azar)",
-   "company": "하이퍼커넥트",
-   "url": "https://www.wanted.co.kr/wd/397357",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/ffa6804e8b41.png"
-  },
-  {
-   "id": "wanted:397389",
-   "source": "wanted",
-   "title": "AI Native 글로벌 사업개발·그로스",
-   "company": "블랙후즈",
-   "url": "https://www.wanted.co.kr/wd/397389",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/e27ce1291582.png"
-  },
-  {
-   "id": "wanted:397527",
-   "source": "wanted",
-   "title": "[계약직] AI Native 글로벌 사업개발·그로스",
-   "company": "블랙후즈",
-   "url": "https://www.wanted.co.kr/wd/397527",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/e27ce1291582.png"
   },
   {
    "id": "wanted:397543",
@@ -12172,8 +12292,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/72eab037d0d2.png"
   },
   {
@@ -12198,8 +12318,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/d76e839c0165.png"
   },
   {
@@ -12224,8 +12344,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/f6bef503b51e.png"
   },
   {
@@ -12250,14 +12370,14 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e873bf73adbd.png"
   },
   {
    "id": "wanted:397756",
    "source": "wanted",
-   "title": "AI Engineer",
+   "title": "AI 엔지니어 (AI Engineer)",
    "company": "그래파이",
    "url": "https://www.wanted.co.kr/wd/397756",
    "cats": [
@@ -12276,8 +12396,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8154c146d484.png"
   },
   {
@@ -12302,8 +12422,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/073955714bbf.png"
   },
   {
@@ -12328,8 +12448,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e3afff30fb20.png"
   },
   {
@@ -12354,8 +12474,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/7f7ef1ad206c.png"
   },
   {
@@ -12380,8 +12500,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/073955714bbf.png"
   },
   {
@@ -12406,8 +12526,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/892fe428258a.png"
   },
   {
@@ -12432,8 +12552,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/480a6306d304.png"
   },
   {
@@ -12458,8 +12578,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ba0dcf0385bb.png"
   },
   {
@@ -12484,8 +12604,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/3a46bfc3a6cf.png"
   },
   {
@@ -12510,8 +12630,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/39ccc378e8b7.png"
   },
   {
@@ -12536,8 +12656,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ffa6804e8b41.png"
   },
   {
@@ -12562,8 +12682,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ffa6804e8b41.png"
   },
   {
@@ -12588,8 +12708,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/7b89330c4f80.png"
   },
   {
@@ -12614,8 +12734,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/2ded3ba88197.png"
   },
   {
@@ -12640,8 +12760,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/7b89330c4f80.png"
   },
   {
@@ -12666,35 +12786,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/b6f841b78628.png"
-  },
-  {
-   "id": "wanted:398194",
-   "source": "wanted",
-   "title": "가장 사람 처럼 반응하는 AI 휴먼 연구개발자 (멀티모달 감정인식, AI 휴먼연구)",
-   "company": "마인드브이알",
-   "url": "https://www.wanted.co.kr/wd/398194",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 동대문구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/11190039668b.png"
   },
   {
    "id": "wanted:398207",
@@ -12718,35 +12812,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/ab0180be85e7.png"
-  },
-  {
-   "id": "wanted:398223",
-   "source": "wanted",
-   "title": "Power Platform (앱개발, BI) 엔지니어",
-   "company": "나인닷츠컨설팅",
-   "url": "https://www.wanted.co.kr/wd/398223",
-   "cats": [
-    "mobile"
-   ],
-   "level": "senior",
-   "region": "서울 마포구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/e873bf73adbd.png"
   },
   {
    "id": "wanted:398281",
@@ -12770,8 +12838,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/e68ac34f8626.png"
   },
   {
@@ -12796,8 +12864,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a6b6a960c1bb.png"
   },
   {
@@ -12822,8 +12890,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/395f4718c27d.png"
   },
   {
@@ -12848,8 +12916,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/395f4718c27d.png"
   },
   {
@@ -12874,8 +12942,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/7ba0b8ec8d1a.png"
   },
   {
@@ -12900,8 +12968,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/72eab037d0d2.png"
   },
   {
@@ -12926,8 +12994,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/1a8a9aad308f.png"
   },
   {
@@ -12952,8 +13020,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -12978,8 +13046,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/157a237abd10.png"
   },
   {
@@ -13004,8 +13072,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/727ba70de612.png"
   },
   {
@@ -13030,8 +13098,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4d88c7f4a5d6.png"
   },
   {
@@ -13056,8 +13124,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4d88c7f4a5d6.png"
   },
   {
@@ -13082,61 +13150,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/4d88c7f4a5d6.png"
-  },
-  {
-   "id": "wanted:398765",
-   "source": "wanted",
-   "title": "Product Engineer",
-   "company": "지피에이코리아",
-   "url": "https://www.wanted.co.kr/wd/398765",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 강남구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/90d49dcf96c5.png"
-  },
-  {
-   "id": "wanted:399156",
-   "source": "wanted",
-   "title": "Product Engineer (Backend)",
-   "company": "브이투브이",
-   "url": "https://www.wanted.co.kr/wd/399156",
-   "cats": [
-    "product"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/9dcc70261195.png"
   },
   {
    "id": "wanted:399167",
@@ -13160,8 +13176,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/8e669721ac53.png"
   },
   {
@@ -13186,8 +13202,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a64d4d7e5d15.png"
   },
   {
@@ -13212,8 +13228,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/132a83c14ed4.png"
   },
   {
@@ -13239,8 +13255,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/6f3691f52916.png"
   },
   {
@@ -13265,8 +13281,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/7a7486bd6755.png"
   },
   {
@@ -13291,35 +13307,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/cbbd7012cec4.png"
-  },
-  {
-   "id": "wanted:399470",
-   "source": "wanted",
-   "title": "AI Solution Engineer",
-   "company": "비스텔리젼스",
-   "url": "https://www.wanted.co.kr/wd/399470",
-   "cats": [
-    "ai"
-   ],
-   "level": "senior",
-   "region": "서울 서초구",
-   "region_key": "서울",
-   "deadline": null,
-   "deadline_text": "상시",
-   "posted": "2026-11-22",
-   "public": false,
-   "bigco": false,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
-   "logo": "logos/37b147e09390.png"
   },
   {
    "id": "wanted:399472",
@@ -13343,8 +13333,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/a64d4d7e5d15.png"
   },
   {
@@ -13369,8 +13359,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": true,
+   "last_seen": "2026-12-27",
+   "stale": false,
    "logo": "logos/76cff6efff68.png"
   },
   {
@@ -13395,8 +13385,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -13421,8 +13411,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "also": [
     {
      "source": "jobkorea",
@@ -13453,8 +13443,8 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
   },
   {
@@ -13479,7 +13469,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/2c1dac63e9bd.png"
   },
@@ -13505,7 +13495,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/2c1dac63e9bd.png"
   },
@@ -13531,7 +13521,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/43a47e8a4cbe.png"
   },
@@ -13557,35 +13547,9 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
+   "last_seen": "2026-12-27",
+   "stale": true,
    "logo": null
-  },
-  {
-   "id": "jasoseol:106940-433720",
-   "source": "jasoseol",
-   "title": "와플랫 서비스 백엔드 개발",
-   "company": "NHN waplat",
-   "url": "https://jasoseol.com/recruit/106940",
-   "cats": [
-    "dev"
-   ],
-   "level": "unknown",
-   "region": null,
-   "region_key": null,
-   "deadline": null,
-   "deadline_text": "수시",
-   "posted": "2026-10-28",
-   "public": false,
-   "bigco": true,
-   "sector": null,
-   "employment_type": null,
-   "salary": null,
-   "group": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
-   "stale": false,
-   "logo": "logos/b917de4ce041.png"
   },
   {
    "id": "jasoseol:106918-433633",
@@ -13609,7 +13573,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/9b1933dd2ca8.png"
   },
@@ -13635,7 +13599,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/c3fd1330adae.png"
   },
@@ -13661,7 +13625,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/60abee03d9da.png"
   },
@@ -13687,7 +13651,7 @@
    "salary": null,
    "group": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "stale": false,
    "logo": "logos/60abee03d9da.png"
   }
